@@ -1,0 +1,290 @@
+kelime,kok
+pisi,kedi
+tekir,kedi
+kedicik,kedi
+yavru kedi,kedi
+kuçu,köpek
+yavru köpek,köpek
+enik,köpek
+it,köpek
+beygir,at
+tay,at
+sığır,inek
+dana,inek
+kuzu,koyun
+piliç,tavuk
+horoz,tavuk
+civciv,tavuk
+insan,kişi
+adam,kişi
+kadın,kişi
+erkek,kişi
+oğlan,çocuk
+kız çocuğu,çocuk
+erkek çocuğu,çocuk
+özçekim,selfie
+toplu fotoğraf,grup fotoğrafı
+arkadaşlar,grup fotoğrafı
+izdiham,kalabalık
+gülümseme,gülen insan
+gülümseyen,gülen insan
+kahkaha,gülen insan
+öğün,yemek
+kek,pasta
+plaj,sahil
+kumsal,sahil
+kıyı,sahil
+tepe,dağ
+koru,orman
+ırmak,nehir
+dere,nehir
+çağlayan,şelale
+günbatımı,gün batımı
+gün doğumu,gün batımı
+akşam güneşi,gün batımı
+gök,gökyüzü
+kent,şehir
+cadde,sokak
+kaldırım,sokak
+apartman,bina
+hisar,kale
+kahvehane,kafe
+kafeterya,kafe
+lokanta,restoran
+stat,stadyum
+havaalanı,havalimanı
+çarşı,pazar
+oturma odası,salon
+kanepe,koltuk
+bitki,saksı bitkisi
+saksı,saksı bitkisi
+otomobil,araba
+feribot,vapur
+sandal,tekne
+kayık,tekne
+motor,motosiklet
+cep telefonu,telefon
+laptop,bilgisayar
+dizüstü,bilgisayar
+ss,ekran görüntüsü
+screenshot,ekran görüntüsü
+ekran resmi,ekran görüntüsü
+doküman,belge
+evrak,belge
+fatura,fiş
+makbuz,fiş
+karekod,qr kod
+qr,qr kod
+ders notu,not
+yazı tahtası,tahta
+beyaz tahta,tahta
+kara tahta,tahta
+nikah,düğün
+maç,futbol maçı
+futbol,futbol maçı
+gelinlik,gelin
+sevgili,çift
+sevgililer,çift
+yüz,portre
+tatto,dövme
+dövmeler,dövme
+el ele,el
+jandarma,polis
+oğlak,keçi
+merkep,eşek
+ada tavşanı,tavşan
+boz ayı,ayı
+şempanze,maymun
+karaca,geyik
+kangal köpeği,kangal
+pitbul,pitbull
+golden,golden retriever
+van kedi,van kedisi
+kumru,güvercin
+yaban ördeği,ördek
+kanarya,kuş
+serçe,kuş
+muhabbet kuşu,papağan
+uğurböceği,uğur böceği
+tosbağa,kaplumbağa
+yunus balığı,yunus
+medüz,denizanası
+döner kebap,döner
+dürüm,döner
+izgara köfte,köfte
+spagetti,makarna
+erişte,makarna
+mercimek çorbası,çorba
+pirinç pilavı,pilav
+bulgur pilavı,pilav
+sarma,dolma
+yaprak sarması,dolma
+patates,patates kızartması
+cips,patates kızartması
+sandviç,tost
+et,biftek
+steak,biftek
+sahanda yumurta,yumurta
+haşlanmış yumurta,yumurta
+ekmek arası,tost
+açma,poğaça
+somun,ekmek
+kadayıf,künefe
+muhallebi,sütlaç
+türk lokumu,lokum
+bisküvi,kurabiye
+gofret,çikolata
+portakal suyu,meyve suyu
+vişne suyu,meyve suyu
+şampanya,şarap
+yeşil çimen,çim
+çimen,çim
+çayır,çim
+taş,kaya
+kayalık,kaya
+kumul,çöl
+sisli,sis
+yıldız,yıldızlı gökyüzü
+yıldızlar,yıldızlı gökyüzü
+güneşli,güneş
+ekin,tarla
+buğday tarlası,tarla
+dalgalar,dalga
+güller,gül
+palmiye ağacı,palmiye
+yapraklar,sonbahar yaprakları
+yüzme havuzu,havuz
+bostan,bahçe
+çocuk parkı,oyun parkı
+salıncak,oyun parkı
+kaydırak,oyun parkı
+avm,alışveriş merkezi
+süpermarket,market
+bakkal,market
+tren istasyonu,istasyon
+metro istasyonu,istasyon
+gar,istasyon
+marina,liman
+derslik,sınıf
+okul,sınıf
+çalışma odası,ofis
+fitness,spor salonu
+gym,spor salonu
+hayvanat,hayvanat bahçesi
+otoban,yol
+otoyol,yol
+patika,yol
+duvar yazısı,grafiti
+şantiye,inşaat
+harabe,antik kent
+ören yeri,antik kent
+efes,antik kent
+galata,galata kulesi
+kapadokya,peri bacası
+balon turu,sıcak hava balonu
+iskemle,sandalye
+gardırop,dolap
+buzluk,buzdolabı
+çamaşır,çamaşır makinesi
+tv,televizyon
+tele,televizyon
+abajur,lamba
+kilim,halı
+basamak,merdiven
+merdivenler,merdiven
+lavabolar,lavabo
+tuvalet,klozet
+wc,klozet
+banyo küveti,küvet
+yastıklar,yastık
+mumlar,mum
+resim tablosu,tablo
+kitap rafı,kitaplık
+demlik,çaydanlık
+kahve fincanı,fincan
+çay bardağı,bardak
+çatal,çatal bıçak
+bıçak,çatal bıçak
+pet şişe,şişe
+tır,kamyon
+kamyonet,kamyon
+dolmuş,minibüs
+ticari taksi,taksi
+itfaiye aracı,itfaiye
+itfaiye arabası,itfaiye
+raylı sistem,tramvay
+helikopterler,helikopter
+yelkenli tekne,yelkenli
+kaykaycı,kaykay
+skate,kaykay
+trafik ışığı,trafik lambası
+ipad,tablet
+kulaklıklar,kulaklık
+kamera,fotoğraf makinesi
+fotoğraf makinası,fotoğraf makinesi
+playstation,oyun konsolu
+joystick,oyun konsolu
+anahtarlar,anahtar
+banknot,para
+nakit,para
+banka kartı,kredi kartı
+bavul,valiz
+sırt çanta,sırt çantası
+tükenmez,kalem
+kurşun kalem,kalem
+futbol topu,top
+hediye paketi,hediye
+çiçek buketi,buket
+gelin buketi,buket
+peluş,oyuncak ayı
+bağlama,saz
+türk bayrak,türk bayrağı
+al bayrak,türk bayrağı
+ay yıldız,türk bayrağı
+nazar,nazar boncuğu
+tesbih,tespih
+iznik çinisi,çini
+satranç tahtası,satranç
+hap,ilaç
+haplar,ilaç
+ilaçlar,ilaç
+gazeteler,gazete
+bere,şapka
+kasket,şapka
+ceket,mont
+kaban,mont
+elbiseler,elbise
+takım,takım elbise
+bikini,mayo
+gözlükler,gözlük
+kolyeler,kolye
+alyans,yüzük
+nişan yüzüğü,yüzük
+kartvizitler,kartvizit
+uçak bileti,bilet
+biletler,bilet
+menu,menü
+kimlik,kimlik kartı
+ehliyet,kimlik kartı
+grafikler,grafik
+slayt,sunum
+poster,afiş
+tabelalar,tabela
+nişan töreni,nişan
+kına,kına gecesi
+piknikte,piknik
+çadır,kamp
+kamp ateşi,kamp
+havai fişekler,havai fişek
+yılbaşı ağacı,yılbaşı
+çam ağacı,yılbaşı
+barbekü,mangal
+basket,basketbol
+voley,voleybol
+koşucu,koşu
+maraton,koşu
+kayakçı,kayak
+sörfçü,sörf
+tüplü dalış,dalış
+tırmanma,tırmanış
+dağcılık,tırmanış

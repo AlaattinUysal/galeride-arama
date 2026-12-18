@@ -1,0 +1,101 @@
+id,kok,kategori,clip_istemi_en
+1,kişi,insan,a person
+2,bebek,insan,a baby
+3,çocuk,insan,a child
+4,selfie,insan,a selfie
+5,grup fotoğrafı,insan,a group photo of friends
+6,kalabalık,insan,a crowd of people
+7,gelin,insan,a bride in a wedding dress
+8,gülen insan,insan,a smiling person
+9,kedi,hayvan,a cat
+10,köpek,hayvan,a dog
+11,kuş,hayvan,a bird
+12,martı,hayvan,a seagull
+13,balık,hayvan,a fish
+14,at,hayvan,a horse
+15,inek,hayvan,a cow
+16,koyun,hayvan,a sheep
+17,tavuk,hayvan,a chicken
+18,kelebek,hayvan,a butterfly
+19,yemek,yemek,a plate of food
+20,kahvaltı,yemek,a Turkish breakfast table with cheese olives and eggs
+21,çay,yemek,Turkish tea in a tulip-shaped glass
+22,kahve,yemek,a cup of coffee
+23,simit,yemek,"simit, a Turkish sesame bread ring"
+24,kebap,yemek,a plate of kebab
+25,baklava,yemek,"baklava, a Turkish dessert"
+26,pizza,yemek,a pizza
+27,hamburger,yemek,a hamburger
+28,pasta,yemek,a cake
+29,doğum günü pastası,yemek,a birthday cake with candles
+30,dondurma,yemek,ice cream
+31,meyve,yemek,fresh fruit
+32,salata,yemek,a salad
+33,deniz,doga,the sea
+34,sahil,doga,a beach
+35,dağ,doga,a mountain
+36,orman,doga,a forest
+37,göl,doga,a lake
+38,nehir,doga,a river
+39,şelale,doga,a waterfall
+40,yayla,doga,a green highland meadow with wooden houses
+41,gün batımı,doga,a sunset
+42,gökyüzü,doga,the sky
+43,bulut,doga,clouds
+44,kar,doga,snow
+45,yağmur,doga,a rainy day
+46,çiçek,doga,a flower
+47,ağaç,doga,a tree
+48,gece,doga,a night scene
+49,şehir,mekan,a city
+50,sokak,mekan,a street
+51,bina,mekan,a building
+52,köprü,mekan,a bridge
+53,cami,mekan,a mosque
+54,kilise,mekan,a church
+55,kale,mekan,a castle
+56,müze,mekan,a museum
+57,park,mekan,a park
+58,kafe,mekan,a cafe
+59,restoran,mekan,a restaurant
+60,stadyum,mekan,a stadium
+61,havalimanı,mekan,an airport
+62,pazar,mekan,an open-air market bazaar
+63,ev,ev,a house
+64,mutfak,ev,a kitchen
+65,salon,ev,a living room
+66,yatak odası,ev,a bedroom
+67,banyo,ev,a bathroom
+68,koltuk,ev,a sofa
+69,yatak,ev,a bed
+70,masa,ev,a table
+71,pencere,ev,a window
+72,saksı bitkisi,ev,a potted plant
+73,araba,ulasim,a car
+74,otobüs,ulasim,a bus
+75,tren,ulasim,a train
+76,uçak,ulasim,an airplane
+77,vapur,ulasim,a passenger ferry
+78,tekne,ulasim,a boat
+79,bisiklet,ulasim,a bicycle
+80,motosiklet,ulasim,a motorcycle
+81,telefon,esya,a mobile phone
+82,bilgisayar,esya,a laptop computer
+83,kitap,esya,a book
+84,saat,esya,a clock or watch
+85,çanta,esya,a bag
+86,ayakkabı,esya,shoes
+87,gözlük,esya,glasses
+88,oyuncak,esya,a toy
+89,ekran görüntüsü,belge,a screenshot of a phone screen
+90,belge,belge,a document with text
+91,fiş,belge,a receipt
+92,qr kod,belge,a QR code
+93,not,belge,handwritten notes on paper
+94,tahta,belge,a classroom whiteboard or blackboard
+95,harita,belge,a map
+96,doğum günü,etkinlik,a birthday party
+97,düğün,etkinlik,a wedding ceremony
+98,mezuniyet,etkinlik,a graduation ceremony
+99,konser,etkinlik,a concert
+100,futbol maçı,etkinlik,a football match

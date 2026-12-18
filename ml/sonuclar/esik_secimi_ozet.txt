@@ -1,0 +1,11 @@
+Test kümesi: 14975 fotoğraf (Flickr8k + COCO val + Places365 val, eşik seçiminde kullanılmadı)
+Seçilen kalibrasyon: kirpik, rakip farkı G=0.03, ortak eşik T0=4.5, asgari skor S0=0.18
+Ölçüt: yaygınlık düzeltmeli (hedef %5) kesinlik/duyarlılık/F1, kavramlar üzerinden makro ortalama
+
+Aynı 100 kavram (v0 sözlüğündekiler), aynı test fotoğrafları:
+  v0: Flickr kalibrasyonu, kategori kuralı, T=4.5   65 kavram | kesinlik 0.645  duyarlılık 0.685  F1 0.624
+  v1: karma kalibrasyon, rakip grubu, özel eşik   65 kavram | kesinlik 0.735  duyarlılık 0.656  F1 0.676
+
+v1, ölçülebilen tüm kavramlar:
+  güçlü etiketli (COCO nesneleri, Places sahneleri)  104 kavram | kesinlik 0.789  duyarlılık 0.724  F1 0.742
+  zayıf etiketli (açıklamalardan)                43 kavram | kesinlik 0.640  duyarlılık 0.452  F1 0.492

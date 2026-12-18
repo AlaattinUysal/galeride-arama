@@ -1,0 +1,382 @@
+id,kok,kategori,grup,clip_istemi_en
+1,kişi,insan,,a person
+2,bebek,insan,,a baby
+3,çocuk,insan,,a child
+4,selfie,insan,,a selfie
+5,grup fotoğrafı,insan,,a group photo of friends
+6,kalabalık,insan,,a crowd of people
+7,gelin,insan,,a bride in a wedding dress
+8,gülen insan,insan,,a smiling person
+9,kedi,hayvan,memeli,a cat
+10,köpek,hayvan,memeli,a dog
+11,kuş,hayvan,,a bird
+12,martı,hayvan,kus_tur,a seagull
+13,balık,hayvan,,a fish
+14,at,hayvan,memeli,a horse
+15,inek,hayvan,memeli,a cow
+16,koyun,hayvan,memeli,a sheep
+17,tavuk,hayvan,kus_tur,a chicken
+18,kelebek,hayvan,bocek,a butterfly
+19,yemek,yemek,,a plate of food
+20,kahvaltı,yemek,,a Turkish breakfast table with cheese olives and eggs
+21,çay,yemek,icecek,Turkish tea in a tulip-shaped glass
+22,kahve,yemek,icecek,a cup of coffee
+23,simit,yemek,hamur_isi,"simit, a Turkish sesame bread ring"
+24,kebap,yemek,ana_yemek,a plate of kebab
+25,baklava,yemek,tatli,"baklava, a Turkish dessert"
+26,pizza,yemek,ana_yemek,a pizza
+27,hamburger,yemek,ana_yemek,a hamburger
+28,pasta,yemek,tatli,a cake
+29,doğum günü pastası,yemek,,a birthday cake with candles
+30,dondurma,yemek,tatli,ice cream
+31,meyve,yemek,,fresh fruit
+32,salata,yemek,,a salad
+33,deniz,doga,su,the sea
+34,sahil,doga,,a beach
+35,dağ,doga,,a mountain
+36,orman,doga,,a forest
+37,göl,doga,su,a lake
+38,nehir,doga,su,a river
+39,şelale,doga,,a waterfall
+40,yayla,doga,,a green highland meadow with wooden houses
+41,gün batımı,doga,gun_zamani,a sunset
+42,gökyüzü,doga,,the sky
+43,bulut,doga,,clouds
+44,kar,doga,kar_kum,snow
+45,yağmur,doga,,a rainy day
+46,çiçek,doga,,a flower
+47,ağaç,doga,,a tree
+48,gece,doga,gun_zamani,a night scene
+49,şehir,mekan,,a city
+50,sokak,mekan,,a street
+51,bina,mekan,,a building
+52,köprü,mekan,,a bridge
+53,cami,mekan,ibadethane,a mosque
+54,kilise,mekan,ibadethane,a church
+55,kale,mekan,,a castle
+56,müze,mekan,,a museum
+57,park,mekan,yesil_alan,a park
+58,kafe,mekan,yeme_mekani,a cafe
+59,restoran,mekan,yeme_mekani,a restaurant
+60,stadyum,mekan,,a stadium
+61,havalimanı,mekan,ulasim_mekani,an airport
+62,pazar,mekan,alisveris,an open-air market bazaar
+63,ev,ev,,a house
+64,mutfak,ev,oda,a kitchen
+65,salon,ev,oda,a living room
+66,yatak odası,ev,oda,a bedroom
+67,banyo,ev,oda,a bathroom
+68,koltuk,ev,,a sofa
+69,yatak,ev,,a bed
+70,masa,ev,,a table
+71,pencere,ev,,a window
+72,saksı bitkisi,ev,,a potted plant
+73,araba,ulasim,kara_tasiti,a car
+74,otobüs,ulasim,kara_tasiti,a bus
+75,tren,ulasim,rayli,a train
+76,uçak,ulasim,hava_tasiti,an airplane
+77,vapur,ulasim,deniz_tasiti,a passenger ferry
+78,tekne,ulasim,deniz_tasiti,a boat
+79,bisiklet,ulasim,kucuk_tasit,a bicycle
+80,motosiklet,ulasim,kucuk_tasit,a motorcycle
+81,telefon,esya,,a mobile phone
+82,bilgisayar,esya,,a laptop computer
+83,kitap,esya,,a book
+84,saat,esya,,a clock or watch
+85,çanta,esya,,a bag
+86,ayakkabı,esya,,shoes
+87,gözlük,esya,,glasses
+88,oyuncak,esya,,a toy
+89,ekran görüntüsü,belge,belge_turu,a screenshot of a phone screen
+90,belge,belge,belge_turu,a document with text
+91,fiş,belge,belge_turu,a receipt
+92,qr kod,belge,belge_turu,a QR code
+93,not,belge,belge_turu,handwritten notes on paper
+94,tahta,belge,belge_turu,a classroom whiteboard or blackboard
+95,harita,belge,belge_turu,a map
+96,doğum günü,etkinlik,etkinlik_turu,a birthday party
+97,düğün,etkinlik,etkinlik_turu,a wedding ceremony
+98,mezuniyet,etkinlik,etkinlik_turu,a graduation ceremony
+99,konser,etkinlik,etkinlik_turu,a concert
+100,futbol maçı,spor,spor_turu,a football match
+101,damat,insan,,a groom in a wedding suit
+102,aile,insan,,a family photo with parents and children
+103,çift,insan,,a romantic couple
+104,portre,insan,,a portrait photo of a face
+105,el,insan,,a close-up of a hand
+106,dövme,insan,,a tattoo on skin
+107,polis,insan,,a police officer
+108,asker,insan,,a soldier in uniform
+109,keçi,hayvan,memeli,a goat
+110,eşek,hayvan,memeli,a donkey
+111,tavşan,hayvan,memeli,a rabbit
+112,sincap,hayvan,memeli,a squirrel
+113,ayı,hayvan,memeli,a bear
+114,aslan,hayvan,memeli,a lion
+115,kaplan,hayvan,memeli,a tiger
+116,fil,hayvan,memeli,an elephant
+117,zürafa,hayvan,memeli,a giraffe
+118,zebra,hayvan,memeli,a zebra
+119,maymun,hayvan,memeli,a monkey
+120,geyik,hayvan,memeli,a deer
+121,tilki,hayvan,memeli,a fox
+122,kurt,hayvan,memeli,a wolf
+123,deve,hayvan,memeli,a camel
+124,hamster,hayvan,memeli,a hamster
+125,kirpi,hayvan,memeli,a hedgehog
+126,kangal,hayvan,kopek_cinsi,"a Kangal, a large Turkish shepherd dog with a black face"
+127,pitbull,hayvan,kopek_cinsi,a pit bull terrier dog
+128,golden retriever,hayvan,kopek_cinsi,a golden retriever dog
+129,van kedisi,hayvan,,"a Turkish Van cat, a white cat with odd-colored eyes"
+130,güvercin,hayvan,kus_tur,a pigeon
+131,ördek,hayvan,kus_tur,a duck
+132,kaz,hayvan,kus_tur,a goose
+133,papağan,hayvan,kus_tur,a parrot
+134,kartal,hayvan,kus_tur,an eagle
+135,baykuş,hayvan,kus_tur,an owl
+136,leylek,hayvan,kus_tur,a stork
+137,flamingo,hayvan,kus_tur,a flamingo
+138,penguen,hayvan,kus_tur,a penguin
+139,kuğu,hayvan,kus_tur,a swan
+140,hindi,hayvan,kus_tur,a turkey bird
+141,arı,hayvan,bocek,a bee
+142,uğur böceği,hayvan,bocek,a ladybug
+143,örümcek,hayvan,bocek,a spider
+144,karınca,hayvan,bocek,an ant
+145,kaplumbağa,hayvan,surungen,a turtle
+146,yılan,hayvan,surungen,a snake
+147,kertenkele,hayvan,surungen,a lizard
+148,yunus,hayvan,deniz_canlisi,a dolphin
+149,fok,hayvan,deniz_canlisi,a seal
+150,yengeç,hayvan,deniz_canlisi,a crab
+151,denizanası,hayvan,deniz_canlisi,a jellyfish
+152,lahmacun,yemek,ana_yemek,"lahmacun, a thin Turkish flatbread topped with minced meat"
+153,pide,yemek,ana_yemek,"Turkish pide, a boat-shaped flatbread with toppings"
+154,döner,yemek,ana_yemek,doner kebab meat sliced from a vertical rotisserie
+155,köfte,yemek,ana_yemek,grilled Turkish meatballs
+156,mantı,yemek,ana_yemek,Turkish manti dumplings with yogurt
+157,makarna,yemek,ana_yemek,a plate of pasta
+158,çorba,yemek,ana_yemek,a bowl of soup
+159,pilav,yemek,ana_yemek,a plate of rice pilaf
+160,dolma,yemek,ana_yemek,stuffed grape leaves dolma
+161,iskender,yemek,ana_yemek,iskender kebab with tomato sauce and yogurt
+162,menemen,yemek,ana_yemek,"menemen, Turkish scrambled eggs with tomatoes in a pan"
+163,kumpir,yemek,ana_yemek,"kumpir, a stuffed baked potato"
+164,midye dolma,yemek,ana_yemek,stuffed mussels with rice
+165,çiğ köfte,yemek,ana_yemek,"cig kofte, spicy Turkish bulgur balls wrapped in lettuce"
+166,kuru fasulye,yemek,ana_yemek,Turkish white bean stew
+167,sushi,yemek,ana_yemek,sushi
+168,patates kızartması,yemek,ana_yemek,french fries
+169,tost,yemek,ana_yemek,a toasted sandwich
+170,biftek,yemek,ana_yemek,a grilled steak
+171,yumurta,yemek,,eggs
+172,börek,yemek,hamur_isi,"borek, a Turkish layered pastry"
+173,poğaça,yemek,hamur_isi,"pogaca, soft Turkish savory pastries"
+174,ekmek,yemek,hamur_isi,bread
+175,gözleme,yemek,hamur_isi,"gozleme, a Turkish stuffed flatbread"
+176,kruvasan,yemek,hamur_isi,a croissant
+177,künefe,yemek,tatli,"kunefe, a hot Turkish cheese dessert with shredded pastry"
+178,sütlaç,yemek,tatli,Turkish rice pudding in a clay bowl
+179,lokum,yemek,tatli,Turkish delight
+180,kurabiye,yemek,tatli,cookies
+181,çikolata,yemek,tatli,chocolate
+182,waffle,yemek,tatli,a waffle
+183,donut,yemek,tatli,a donut
+184,elma,yemek,meyve_turu,an apple
+185,muz,yemek,meyve_turu,a banana
+186,portakal,yemek,meyve_turu,an orange fruit
+187,çilek,yemek,meyve_turu,strawberries
+188,karpuz,yemek,meyve_turu,a watermelon
+189,üzüm,yemek,meyve_turu,grapes
+190,kiraz,yemek,meyve_turu,cherries
+191,nar,yemek,meyve_turu,a pomegranate
+192,limon,yemek,meyve_turu,a lemon
+193,incir,yemek,meyve_turu,figs
+194,sebze,yemek,,fresh vegetables
+195,domates,yemek,sebze_turu,tomatoes
+196,biber,yemek,sebze_turu,peppers
+197,patlıcan,yemek,sebze_turu,an eggplant
+198,havuç,yemek,sebze_turu,carrots
+199,mısır,yemek,sebze_turu,corn on the cob
+200,türk kahvesi,yemek,,Turkish coffee in a small cup with foam
+201,ayran,yemek,icecek,"ayran, a white yogurt drink in a glass"
+202,meyve suyu,yemek,icecek,a glass of fruit juice
+203,bira,yemek,icecek,a glass of beer
+204,şarap,yemek,icecek,a glass of wine
+205,kokteyl,yemek,icecek,a cocktail
+206,limonata,yemek,icecek,a glass of lemonade
+207,peynir,yemek,,cheese
+208,zeytin,yemek,,olives
+209,kum,doga,kar_kum,sand
+210,çim,doga,,green grass lawn
+211,kaya,doga,,rocks
+212,çöl,doga,,a desert
+213,mağara,doga,,a cave
+214,ada,doga,,an island
+215,sis,doga,,fog
+216,gökkuşağı,doga,,a rainbow
+217,yıldızlı gökyüzü,doga,,a starry night sky
+218,güneş,doga,,the sun shining
+219,tarla,doga,,a farm field
+220,dalga,doga,,ocean waves
+221,su,doga,,water
+222,gül,doga,cicek_turu,a rose
+223,lale,doga,cicek_turu,a tulip
+224,papatya,doga,cicek_turu,a daisy
+225,ayçiçeği,doga,cicek_turu,a sunflower
+226,orkide,doga,cicek_turu,an orchid
+227,lavanta,doga,cicek_turu,lavender
+228,palmiye,doga,,a palm tree
+229,kaktüs,doga,,a cactus
+230,sonbahar yaprakları,doga,,colorful autumn leaves
+231,havuz,mekan,su,a swimming pool
+232,bahçe,mekan,yesil_alan,a garden
+233,oyun parkı,mekan,,a children's playground
+234,alışveriş merkezi,mekan,alisveris,a shopping mall
+235,market,mekan,alisveris,a supermarket aisle
+236,istasyon,mekan,ulasim_mekani,a train or metro station
+237,liman,mekan,ulasim_mekani,a harbor with boats
+238,sınıf,mekan,oda,a classroom
+239,ofis,mekan,oda,an office
+240,kütüphane,mekan,oda,a library with bookshelves
+241,spor salonu,mekan,oda,a gym
+242,meydan,mekan,,a city square
+243,saat kulesi,mekan,,a clock tower
+244,çeşme,mekan,,an old Ottoman stone fountain
+245,lunapark,mekan,,an amusement park
+246,hayvanat bahçesi,mekan,,a zoo
+247,akvaryum,mekan,,an aquarium with fish
+248,otopark,mekan,,a parking lot
+249,benzin istasyonu,mekan,,a gas station
+250,iskele,mekan,,a wooden pier
+251,deniz feneri,mekan,,a lighthouse
+252,köy,mekan,,a village
+253,yol,mekan,,a road
+254,tünel,mekan,,a tunnel
+255,grafiti,mekan,,graffiti on a wall
+256,inşaat,mekan,,a construction site
+257,antik kent,mekan,,ancient ruins with stone columns
+258,galata kulesi,mekan,simge_yapi,the Galata Tower in Istanbul
+259,kız kulesi,mekan,simge_yapi,the Maiden's Tower on the Bosphorus
+260,ayasofya,mekan,simge_yapi,the Hagia Sophia in Istanbul
+261,anıtkabir,mekan,simge_yapi,"Anitkabir, the mausoleum of Ataturk in Ankara"
+262,peri bacası,mekan,simge_yapi,fairy chimneys in Cappadocia
+263,pamukkale,mekan,simge_yapi,the white travertine terraces of Pamukkale
+264,sandalye,ev,,a chair
+265,dolap,ev,,a wardrobe cabinet
+266,buzdolabı,ev,beyaz_esya,a refrigerator
+267,fırın,ev,beyaz_esya,an oven
+268,çamaşır makinesi,ev,beyaz_esya,a washing machine
+269,televizyon,ev,,a television
+270,lamba,ev,,a lamp
+271,halı,ev,,a carpet rug
+272,perde,ev,,curtains
+273,ayna,ev,,a mirror
+274,kapı,ev,,a door
+275,merdiven,ev,,stairs
+276,şömine,ev,,a fireplace
+277,balkon,ev,,a balcony
+278,lavabo,ev,,a sink
+279,klozet,ev,,a toilet
+280,küvet,ev,,a bathtub
+281,yastık,ev,,pillows
+282,vazo,ev,,a vase
+283,mum,ev,,candles
+284,tablo,ev,,a painting on the wall
+285,kitaplık,ev,,a bookshelf
+286,çaydanlık,ev,,a Turkish double teapot
+287,semaver,ev,,a samovar
+288,cezve,ev,,"a cezve, a small Turkish coffee pot"
+289,tencere,ev,,a cooking pot
+290,tava,ev,,a frying pan
+291,tabak,ev,,a plate
+292,bardak,ev,,a drinking glass
+293,fincan,ev,,a cup
+294,çatal bıçak,ev,,a fork and knife
+295,şişe,ev,,a bottle
+296,kamyon,ulasim,kara_tasiti,a truck
+297,minibüs,ulasim,kara_tasiti,a minibus
+298,traktör,ulasim,kara_tasiti,a tractor
+299,taksi,ulasim,,a yellow taxi
+300,ambulans,ulasim,,an ambulance
+301,itfaiye,ulasim,,a fire truck
+302,tramvay,ulasim,rayli,a tram
+303,metro,ulasim,rayli,a subway train
+304,helikopter,ulasim,hava_tasiti,a helicopter
+305,sıcak hava balonu,ulasim,hava_tasiti,a hot air balloon
+306,gemi,ulasim,deniz_tasiti,a large ship
+307,yelkenli,ulasim,deniz_tasiti,a sailboat
+308,kano,ulasim,deniz_tasiti,a canoe or kayak
+309,scooter,ulasim,kucuk_tasit,an electric scooter
+310,kaykay,ulasim,kucuk_tasit,a skateboard
+311,trafik,ulasim,,a traffic jam with many cars
+312,trafik lambası,ulasim,,a traffic light
+313,tablet,esya,,a tablet computer
+314,kulaklık,esya,,headphones
+315,fotoğraf makinesi,esya,,a camera
+316,oyun konsolu,esya,,a video game controller
+317,anahtar,esya,,keys
+318,cüzdan,esya,,a wallet
+319,para,esya,,paper money banknotes
+320,kredi kartı,esya,,a credit card
+321,şemsiye,esya,,an umbrella
+322,valiz,esya,,a suitcase
+323,sırt çantası,esya,,a backpack
+324,kalem,esya,,a pen
+325,defter,esya,,a notebook
+326,top,esya,,a ball
+327,balon,esya,,party balloons
+328,hediye,esya,,a wrapped gift box
+329,buket,esya,,a bouquet of flowers
+330,oyuncak ayı,esya,,a teddy bear
+331,gitar,esya,muzik_aleti,a guitar
+332,piyano,esya,muzik_aleti,a piano
+333,keman,esya,muzik_aleti,a violin
+334,davul,esya,muzik_aleti,a drum
+335,saz,esya,muzik_aleti,"a baglama saz, a Turkish long-necked lute"
+336,bayrak,esya,,a flag
+337,türk bayrağı,esya,,the red Turkish flag with a white crescent and star
+338,nazar boncuğu,esya,,"a nazar, a blue Turkish evil eye bead"
+339,tespih,esya,,prayer beads
+340,çini,esya,,colorful Turkish Iznik tiles
+341,tavla,esya,,a backgammon board
+342,satranç,esya,,a chess board
+343,ilaç,esya,,medicine pills
+344,gazete,esya,,a newspaper
+345,şapka,giyim,,a hat
+346,mont,giyim,,a jacket
+347,elbise,giyim,,a dress
+348,takım elbise,giyim,,a man in a suit
+349,mayo,giyim,,a swimsuit
+350,kask,giyim,,a helmet
+351,güneş gözlüğü,giyim,,sunglasses
+352,kolye,giyim,,a necklace
+353,yüzük,giyim,,a ring on a finger
+354,kartvizit,belge,belge_turu,a business card
+355,bilet,belge,belge_turu,a ticket
+356,menü,belge,belge_turu,a restaurant menu
+357,kimlik kartı,belge,belge_turu,an identity card
+358,pasaport,belge,belge_turu,a passport
+359,grafik,belge,belge_turu,a chart or graph
+360,sunum,belge,belge_turu,a presentation slide on a screen
+361,afiş,belge,belge_turu,a poster
+362,tabela,belge,,a sign board
+363,nişan,etkinlik,etkinlik_turu,an engagement ceremony with rings
+364,kına gecesi,etkinlik,etkinlik_turu,"a Turkish henna night, a bride with a red veil"
+365,tiyatro,etkinlik,etkinlik_turu,a theater stage performance
+366,parti,etkinlik,etkinlik_turu,a party with people celebrating
+367,piknik,etkinlik,,a picnic on the grass
+368,kamp,etkinlik,,a camping tent
+369,havai fişek,etkinlik,,fireworks
+370,yılbaşı,etkinlik,,a decorated Christmas tree for New Year
+371,mangal,etkinlik,,a barbecue grill with meat
+372,basketbol,spor,spor_turu,people playing basketball
+373,voleybol,spor,spor_turu,people playing volleyball
+374,tenis,spor,spor_turu,people playing tennis
+375,yüzme,spor,spor_turu,people swimming
+376,koşu,spor,spor_turu,people running a race
+377,kayak,spor,spor_turu,people skiing on snow
+378,sörf,spor,spor_turu,a surfer riding a wave
+379,dalış,spor,spor_turu,scuba diving underwater
+380,tırmanış,spor,spor_turu,a person rock climbing
+381,yoga,spor,spor_turu,a person doing yoga

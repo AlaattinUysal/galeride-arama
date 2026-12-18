@@ -1,0 +1,458 @@
+ust,kok
+hayvan,kedi
+hayvan,köpek
+hayvan,kuş
+hayvan,martı
+hayvan,balık
+hayvan,at
+hayvan,inek
+hayvan,koyun
+hayvan,tavuk
+hayvan,kelebek
+hayvan,keçi
+hayvan,eşek
+hayvan,tavşan
+hayvan,sincap
+hayvan,ayı
+hayvan,aslan
+hayvan,kaplan
+hayvan,fil
+hayvan,zürafa
+hayvan,zebra
+hayvan,maymun
+hayvan,geyik
+hayvan,tilki
+hayvan,kurt
+hayvan,deve
+hayvan,hamster
+hayvan,kirpi
+hayvan,kangal
+hayvan,pitbull
+hayvan,golden retriever
+hayvan,van kedisi
+hayvan,güvercin
+hayvan,ördek
+hayvan,kaz
+hayvan,papağan
+hayvan,kartal
+hayvan,baykuş
+hayvan,leylek
+hayvan,flamingo
+hayvan,penguen
+hayvan,kuğu
+hayvan,hindi
+hayvan,arı
+hayvan,uğur böceği
+hayvan,örümcek
+hayvan,karınca
+hayvan,kaplumbağa
+hayvan,yılan
+hayvan,kertenkele
+hayvan,yunus
+hayvan,fok
+hayvan,yengeç
+hayvan,denizanası
+evcil hayvan,kedi
+evcil hayvan,köpek
+evcil hayvan,hamster
+evcil hayvan,tavşan
+evcil hayvan,papağan
+evcil hayvan,balık
+evcil hayvan,kangal
+evcil hayvan,pitbull
+evcil hayvan,golden retriever
+evcil hayvan,van kedisi
+çiftlik hayvanı,inek
+çiftlik hayvanı,koyun
+çiftlik hayvanı,keçi
+çiftlik hayvanı,at
+çiftlik hayvanı,eşek
+çiftlik hayvanı,tavuk
+çiftlik hayvanı,hindi
+çiftlik hayvanı,kaz
+çiftlik hayvanı,ördek
+vahşi hayvan,ayı
+vahşi hayvan,aslan
+vahşi hayvan,kaplan
+vahşi hayvan,fil
+vahşi hayvan,zürafa
+vahşi hayvan,zebra
+vahşi hayvan,maymun
+vahşi hayvan,geyik
+vahşi hayvan,tilki
+vahşi hayvan,kurt
+kuş,martı
+kuş,tavuk
+kuş,güvercin
+kuş,ördek
+kuş,kaz
+kuş,papağan
+kuş,kartal
+kuş,baykuş
+kuş,leylek
+kuş,flamingo
+kuş,penguen
+kuş,kuğu
+kuş,hindi
+köpek,kangal
+köpek,pitbull
+köpek,golden retriever
+kedi,van kedisi
+böcek,kelebek
+böcek,arı
+böcek,uğur böceği
+böcek,örümcek
+böcek,karınca
+deniz canlısı,balık
+deniz canlısı,yunus
+deniz canlısı,fok
+deniz canlısı,yengeç
+deniz canlısı,denizanası
+sürüngen,kaplumbağa
+sürüngen,yılan
+sürüngen,kertenkele
+yiyecek,yemek
+yiyecek,kahvaltı
+yiyecek,simit
+yiyecek,kebap
+yiyecek,baklava
+yiyecek,pizza
+yiyecek,hamburger
+yiyecek,pasta
+yiyecek,doğum günü pastası
+yiyecek,dondurma
+yiyecek,meyve
+yiyecek,salata
+yiyecek,lahmacun
+yiyecek,pide
+yiyecek,döner
+yiyecek,köfte
+yiyecek,mantı
+yiyecek,makarna
+yiyecek,çorba
+yiyecek,pilav
+yiyecek,dolma
+yiyecek,iskender
+yiyecek,menemen
+yiyecek,kumpir
+yiyecek,midye dolma
+yiyecek,çiğ köfte
+yiyecek,kuru fasulye
+yiyecek,sushi
+yiyecek,patates kızartması
+yiyecek,tost
+yiyecek,biftek
+yiyecek,yumurta
+yiyecek,börek
+yiyecek,poğaça
+yiyecek,ekmek
+yiyecek,gözleme
+yiyecek,kruvasan
+yiyecek,künefe
+yiyecek,sütlaç
+yiyecek,lokum
+yiyecek,kurabiye
+yiyecek,çikolata
+yiyecek,waffle
+yiyecek,donut
+yiyecek,elma
+yiyecek,muz
+yiyecek,portakal
+yiyecek,çilek
+yiyecek,karpuz
+yiyecek,üzüm
+yiyecek,kiraz
+yiyecek,nar
+yiyecek,limon
+yiyecek,incir
+yiyecek,sebze
+yiyecek,domates
+yiyecek,biber
+yiyecek,patlıcan
+yiyecek,havuç
+yiyecek,mısır
+yiyecek,peynir
+yiyecek,zeytin
+türk mutfağı,kebap
+türk mutfağı,lahmacun
+türk mutfağı,pide
+türk mutfağı,döner
+türk mutfağı,köfte
+türk mutfağı,mantı
+türk mutfağı,dolma
+türk mutfağı,iskender
+türk mutfağı,menemen
+türk mutfağı,kumpir
+türk mutfağı,midye dolma
+türk mutfağı,çiğ köfte
+türk mutfağı,kuru fasulye
+türk mutfağı,börek
+türk mutfağı,poğaça
+türk mutfağı,gözleme
+türk mutfağı,simit
+türk mutfağı,baklava
+türk mutfağı,künefe
+türk mutfağı,sütlaç
+türk mutfağı,lokum
+türk mutfağı,türk kahvesi
+türk mutfağı,çay
+türk mutfağı,ayran
+türk mutfağı,kahvaltı
+tatlı,baklava
+tatlı,pasta
+tatlı,doğum günü pastası
+tatlı,dondurma
+tatlı,künefe
+tatlı,sütlaç
+tatlı,lokum
+tatlı,kurabiye
+tatlı,çikolata
+tatlı,waffle
+tatlı,donut
+hamur işi,simit
+hamur işi,börek
+hamur işi,poğaça
+hamur işi,ekmek
+hamur işi,gözleme
+hamur işi,kruvasan
+hamur işi,pide
+fast food,pizza
+fast food,hamburger
+fast food,patates kızartması
+fast food,tost
+fast food,döner
+içecek,çay
+içecek,kahve
+içecek,türk kahvesi
+içecek,ayran
+içecek,meyve suyu
+içecek,bira
+içecek,şarap
+içecek,kokteyl
+içecek,limonata
+kahve,türk kahvesi
+pasta,doğum günü pastası
+meyve,elma
+meyve,muz
+meyve,portakal
+meyve,çilek
+meyve,karpuz
+meyve,üzüm
+meyve,kiraz
+meyve,nar
+meyve,limon
+meyve,incir
+sebze,domates
+sebze,biber
+sebze,patlıcan
+sebze,havuç
+sebze,mısır
+alkol,bira
+alkol,şarap
+alkol,kokteyl
+doğa,deniz
+doğa,sahil
+doğa,dağ
+doğa,orman
+doğa,göl
+doğa,nehir
+doğa,şelale
+doğa,yayla
+doğa,çiçek
+doğa,ağaç
+doğa,kum
+doğa,çim
+doğa,kaya
+doğa,çöl
+doğa,mağara
+doğa,ada
+doğa,tarla
+doğa,dalga
+doğa,gül
+doğa,lale
+doğa,papatya
+doğa,ayçiçeği
+doğa,orkide
+doğa,lavanta
+doğa,palmiye
+doğa,kaktüs
+doğa,sonbahar yaprakları
+manzara,deniz
+manzara,dağ
+manzara,göl
+manzara,şelale
+manzara,yayla
+manzara,orman
+manzara,gün batımı
+manzara,sahil
+manzara,çöl
+manzara,ada
+manzara,peri bacası
+manzara,pamukkale
+manzara,yıldızlı gökyüzü
+çiçek,gül
+çiçek,lale
+çiçek,papatya
+çiçek,ayçiçeği
+çiçek,orkide
+çiçek,lavanta
+çiçek,buket
+ağaç,palmiye
+hava durumu,kar
+hava durumu,yağmur
+hava durumu,sis
+hava durumu,güneş
+hava durumu,gökkuşağı
+hava durumu,bulut
+taşıt,araba
+taşıt,otobüs
+taşıt,tren
+taşıt,uçak
+taşıt,vapur
+taşıt,tekne
+taşıt,bisiklet
+taşıt,motosiklet
+taşıt,kamyon
+taşıt,minibüs
+taşıt,traktör
+taşıt,taksi
+taşıt,ambulans
+taşıt,itfaiye
+taşıt,tramvay
+taşıt,metro
+taşıt,helikopter
+taşıt,sıcak hava balonu
+taşıt,gemi
+taşıt,yelkenli
+taşıt,kano
+taşıt,scooter
+taşıt,kaykay
+araç,araba
+araç,otobüs
+araç,motosiklet
+araç,kamyon
+araç,minibüs
+araç,traktör
+araç,taksi
+araç,ambulans
+araç,itfaiye
+araba,taksi
+tekne,yelkenli
+tekne,kano
+toplu taşıma,otobüs
+toplu taşıma,tren
+toplu taşıma,vapur
+toplu taşıma,tramvay
+toplu taşıma,metro
+toplu taşıma,minibüs
+ibadethane,cami
+ibadethane,kilise
+cami,ayasofya
+tarihi yer,kale
+tarihi yer,müze
+tarihi yer,cami
+tarihi yer,kilise
+tarihi yer,antik kent
+tarihi yer,galata kulesi
+tarihi yer,kız kulesi
+tarihi yer,ayasofya
+tarihi yer,anıtkabir
+tarihi yer,saat kulesi
+tarihi yer,çeşme
+kule,galata kulesi
+kule,kız kulesi
+kule,saat kulesi
+istanbul,galata kulesi
+istanbul,kız kulesi
+istanbul,ayasofya
+istanbul,vapur
+mobilya,koltuk
+mobilya,yatak
+mobilya,masa
+mobilya,sandalye
+mobilya,dolap
+mobilya,kitaplık
+beyaz eşya,buzdolabı
+beyaz eşya,fırın
+beyaz eşya,çamaşır makinesi
+mutfak eşyası,tencere
+mutfak eşyası,tava
+mutfak eşyası,çaydanlık
+mutfak eşyası,cezve
+mutfak eşyası,tabak
+mutfak eşyası,bardak
+mutfak eşyası,fincan
+mutfak eşyası,çatal bıçak
+mutfak eşyası,şişe
+mutfak eşyası,semaver
+elektronik,telefon
+elektronik,bilgisayar
+elektronik,tablet
+elektronik,televizyon
+elektronik,kulaklık
+elektronik,fotoğraf makinesi
+elektronik,oyun konsolu
+müzik aleti,gitar
+müzik aleti,piyano
+müzik aleti,keman
+müzik aleti,davul
+müzik aleti,saz
+giysi,şapka
+giysi,mont
+giysi,elbise
+giysi,takım elbise
+giysi,mayo
+kıyafet,şapka
+kıyafet,mont
+kıyafet,elbise
+kıyafet,takım elbise
+kıyafet,mayo
+takı,kolye
+takı,yüzük
+kart,kartvizit
+kart,kredi kartı
+kart,kimlik kartı
+kutlama,doğum günü
+kutlama,düğün
+kutlama,mezuniyet
+kutlama,nişan
+kutlama,kına gecesi
+kutlama,parti
+kutlama,yılbaşı
+kutlama,havai fişek
+kutlama,doğum günü pastası
+tören,düğün
+tören,mezuniyet
+tören,nişan
+spor,futbol maçı
+spor,basketbol
+spor,voleybol
+spor,tenis
+spor,yüzme
+spor,koşu
+spor,kayak
+spor,sörf
+spor,dalış
+spor,tırmanış
+spor,yoga
+su sporu,yüzme
+su sporu,sörf
+su sporu,dalış
+su sporu,kano
+kış sporu,kayak
+oda,mutfak
+oda,salon
+oda,yatak odası
+oda,banyo
+iç mekan,mutfak
+iç mekan,salon
+iç mekan,yatak odası
+iç mekan,banyo
+iç mekan,sınıf
+iç mekan,ofis
+iç mekan,kütüphane
+iç mekan,spor salonu
+eğlence,lunapark
+eğlence,konser
+eğlence,parti
+eğlence,tiyatro
