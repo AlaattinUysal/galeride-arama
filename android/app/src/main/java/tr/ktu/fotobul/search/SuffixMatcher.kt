@@ -58,19 +58,28 @@ object SuffixMatcher {
         return root.dropLast(1) + soft
     }
 
-    /** [word], [root] köküne ekler getirilmiş hali mi? Eşleşirse true. */
-    fun matches(word: String, root: String): Boolean {
-        if (word == root) return true
+    enum class Match { NONE, SOFTENED, DIRECT }
+
+    /**
+     * Eşleşmenin türü. DIRECT: kök aynen korunmuş ("karda" = kar + da). SOFTENED: yalnızca ünsüz
+     * yumuşamasıyla ("köpeğim"). Ayrıştırıcı DIRECT'i öne alır; yoksa "karda" yanlışlıkla
+     * "kart" → "kard" + "a" diye çözülür (Türkçede "karta" olur).
+     */
+    fun match(word: String, root: String): Match {
+        if (word == root) return Match.DIRECT
         if (word.length > root.length && word.startsWith(root) &&
             isSuffixChain(word.substring(root.length))
-        ) return true
-        val soft = softened(root) ?: return false
+        ) return Match.DIRECT
+        val soft = softened(root) ?: return Match.NONE
         if (word.length > soft.length && word.startsWith(soft)) {
             val rest = word.substring(soft.length)
-            if (rest[0] in TurkishText.VOWELS && isSuffixChain(rest)) return true
+            if (rest[0] in TurkishText.VOWELS && isSuffixChain(rest)) return Match.SOFTENED
         }
-        return false
+        return Match.NONE
     }
+
+    /** [word], [root] köküne ekler getirilmiş hali mi? Eşleşirse true. */
+    fun matches(word: String, root: String): Boolean = match(word, root) != Match.NONE
 
     /**
      * Birleşik adın son kelimesi için ("gün batımı", "doğum günü"): tamlama eki düşmüş tabanı da dener.

@@ -1,11 +1,12 @@
-Test kümesi: 14975 fotoğraf (Flickr8k + COCO val + Places365 val, eşik seçiminde kullanılmadı)
-Seçilen kalibrasyon: kirpik, rakip farkı G=0.03, ortak eşik T0=4.5, asgari skor S0=0.18
-Ölçüt: yaygınlık düzeltmeli (hedef %5) kesinlik/duyarlılık/F1, kavramlar üzerinden makro ortalama
+Test kümesi: 14809 fotoğraf (Flickr8k + COCO val + Places365 val, eşik seçiminde kullanılmadı)
+Kavram vektörleri: kavram_vektorleri_v1_ogrenilmis.npz
+Seçilen kalibrasyon: ortalama, rakip farkı G=0.01, ortak eşik T0=1.0, asgari skor S0=0.18
+Ölçüt: yaygınlık düzeltmeli (hedef %5) kesinlik/duyarlılık/F1/F0.5 (eşikler F0.5'e göre seçildi), kavramlar üzerinden makro ortalama
 
 Aynı 100 kavram (v0 sözlüğündekiler), aynı test fotoğrafları:
-  v0: Flickr kalibrasyonu, kategori kuralı, T=4.5   65 kavram | kesinlik 0.645  duyarlılık 0.685  F1 0.624
-  v1: karma kalibrasyon, rakip grubu, özel eşik   65 kavram | kesinlik 0.735  duyarlılık 0.656  F1 0.676
+  v0: Flickr kalibrasyonu, kategori kuralı, T=4.5   66 kavram | kesinlik 0.731  duyarlılık 0.653  F1 0.658  F0.5 0.687
+  v1: karma kalibrasyon, rakip grubu, özel eşik   66 kavram | kesinlik 0.878  duyarlılık 0.621  F1 0.715  F0.5 0.799
 
 v1, ölçülebilen tüm kavramlar:
-  güçlü etiketli (COCO nesneleri, Places sahneleri)  104 kavram | kesinlik 0.789  duyarlılık 0.724  F1 0.742
-  zayıf etiketli (açıklamalardan)                43 kavram | kesinlik 0.640  duyarlılık 0.452  F1 0.492
+  güçlü etiketli (COCO nesneleri, Places sahneleri)  110 kavram | kesinlik 0.914  duyarlılık 0.683  F1 0.771  F0.5 0.846
+  zayıf etiketli (açıklamalardan)                64 kavram | kesinlik 0.763  duyarlılık 0.421  F1 0.523  F0.5 0.633

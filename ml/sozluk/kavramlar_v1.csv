@@ -4,7 +4,7 @@ id,kok,kategori,grup,clip_istemi_en
 3,çocuk,insan,,a child
 4,selfie,insan,,a selfie
 5,grup fotoğrafı,insan,,a group photo of friends
-6,kalabalık,insan,,a crowd of people
+6,kalabalık,insan,,a large crowd at an event
 7,gelin,insan,,a bride in a wedding dress
 8,gülen insan,insan,,a smiling person
 9,kedi,hayvan,memeli,a cat
@@ -31,8 +31,8 @@ id,kok,kategori,grup,clip_istemi_en
 30,dondurma,yemek,tatli,ice cream
 31,meyve,yemek,,fresh fruit
 32,salata,yemek,,a salad
-33,deniz,doga,su,the sea
-34,sahil,doga,,a beach
+33,deniz,doga,su,the sea with waves
+34,sahil,doga,,a sandy beach by the ocean
 35,dağ,doga,,a mountain
 36,orman,doga,,a forest
 37,göl,doga,su,a lake
@@ -54,7 +54,7 @@ id,kok,kategori,grup,clip_istemi_en
 53,cami,mekan,ibadethane,a mosque
 54,kilise,mekan,ibadethane,a church
 55,kale,mekan,,a castle
-56,müze,mekan,,a museum
+56,müze,mekan,,a museum gallery with paintings
 57,park,mekan,yesil_alan,a park
 58,kafe,mekan,yeme_mekani,a cafe
 59,restoran,mekan,yeme_mekani,a restaurant
@@ -68,7 +68,7 @@ id,kok,kategori,grup,clip_istemi_en
 67,banyo,ev,oda,a bathroom
 68,koltuk,ev,,a sofa
 69,yatak,ev,,a bed
-70,masa,ev,,a table
+70,masa,ev,,a dining table with plates
 71,pencere,ev,,a window
 72,saksı bitkisi,ev,,a potted plant
 73,araba,ulasim,kara_tasiti,a car
@@ -85,7 +85,7 @@ id,kok,kategori,grup,clip_istemi_en
 84,saat,esya,,a clock or watch
 85,çanta,esya,,a bag
 86,ayakkabı,esya,,shoes
-87,gözlük,esya,,glasses
+87,gözlük,esya,,a person wearing eyeglasses
 88,oyuncak,esya,,a toy
 89,ekran görüntüsü,belge,belge_turu,a screenshot of a phone screen
 90,belge,belge,belge_turu,a document with text
@@ -262,7 +262,7 @@ id,kok,kategori,grup,clip_istemi_en
 261,anıtkabir,mekan,simge_yapi,"Anitkabir, the mausoleum of Ataturk in Ankara"
 262,peri bacası,mekan,simge_yapi,fairy chimneys in Cappadocia
 263,pamukkale,mekan,simge_yapi,the white travertine terraces of Pamukkale
-264,sandalye,ev,,a chair
+264,sandalye,ev,,chairs in a room
 265,dolap,ev,,a wardrobe cabinet
 266,buzdolabı,ev,beyaz_esya,a refrigerator
 267,fırın,ev,beyaz_esya,an oven
@@ -344,11 +344,11 @@ id,kok,kategori,grup,clip_istemi_en
 343,ilaç,esya,,medicine pills
 344,gazete,esya,,a newspaper
 345,şapka,giyim,,a hat
-346,mont,giyim,,a jacket
+346,mont,giyim,,a person wearing a winter jacket
 347,elbise,giyim,,a dress
 348,takım elbise,giyim,,a man in a suit
 349,mayo,giyim,,a swimsuit
-350,kask,giyim,,a helmet
+350,kask,giyim,,a person wearing a helmet
 351,güneş gözlüğü,giyim,,sunglasses
 352,kolye,giyim,,a necklace
 353,yüzük,giyim,,a ring on a finger
@@ -373,10 +373,32 @@ id,kok,kategori,grup,clip_istemi_en
 372,basketbol,spor,spor_turu,people playing basketball
 373,voleybol,spor,spor_turu,people playing volleyball
 374,tenis,spor,spor_turu,people playing tennis
-375,yüzme,spor,spor_turu,people swimming
+375,yüzme,spor,spor_turu,a person swimming in water
 376,koşu,spor,spor_turu,people running a race
 377,kayak,spor,spor_turu,people skiing on snow
 378,sörf,spor,spor_turu,a surfer riding a wave
 379,dalış,spor,spor_turu,scuba diving underwater
 380,tırmanış,spor,spor_turu,a person rock climbing
 381,yoga,spor,spor_turu,a person doing yoga
+382,kadın,insan,,a woman
+383,erkek,insan,,a man
+384,yaşlı,insan,,an elderly person
+385,kız çocuğu,insan,,a little girl
+386,erkek çocuğu,insan,,a little boy
+387,koşan,eylem,,a person or dog running fast
+388,atlayan,eylem,,jumping in the air
+389,oturan,eylem,,a person sitting down
+390,yürüyen,eylem,,a person walking
+391,dans,eylem,,people dancing
+392,bank,esya,,a bench
+393,kırmızı,renk,,something red
+394,beyaz,renk,,something white
+395,siyah,renk,,something black
+396,mavi,renk,,something blue
+397,yeşil,renk,,something green
+398,sarı,renk,,something yellow
+399,kahverengi,renk,,something brown
+400,turuncu,renk,,something orange
+401,pembe,renk,,something pink
+402,mor,renk,,something purple
+403,gri,renk,,something gray

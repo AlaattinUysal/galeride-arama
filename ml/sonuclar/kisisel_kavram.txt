@@ -1,0 +1,21 @@
+Kişisel kavram benzetimi (Places365 doğrulama, 168 dev / 197 test sınıfı, galeri 1000: hedef 20, 2 kardeş x 20, sınıf başına 2 deneme)
+Örnek kardeşler: beach ~ coast, ocean; bedroom ~ bedchamber, hotel_room; forest_path ~ forest/broadleaf, forest_road; kitchen ~ wet_bar, galley; playground ~ sandbox, park; street ~ crosswalk, plaza
+
+  k yöntem                             T     m     b | kesinlik duyarlılık   F0.5 yanlış/kavram doğru/kavram
+  3 ortalama                        3.00             |    0.467      0.337  0.433          3.08         2.70
+  3 en_yakin                        3.00             |    0.431      0.313  0.401          3.30         2.50
+  3 merkezli                        3.50             |    0.567      0.241  0.446          1.48         1.93
+  3 merkezli +kardeş                3.00  0.03       |    0.555      0.288  0.468          1.85         2.30
+  3 merkezli +kardeş +geri b.       3.00  0.03   0.0 |    0.555      0.288  0.468          1.85         2.30
+
+  5 ortalama                        3.00             |    0.438      0.292  0.398          2.91         2.27
+  5 en_yakin                        3.00             |    0.402      0.243  0.356          2.80         1.89
+  5 merkezli                        3.25             |    0.475      0.280  0.417          2.41         2.18
+  5 merkezli +kardeş                3.25  0.02       |    0.571      0.221  0.434          1.29         1.72
+  5 merkezli +kardeş +geri b.       3.25  0.02   0.0 |    0.571      0.221  0.434          1.29         1.72
+
+ 10 ortalama                        3.00             |    0.464      0.297  0.417          2.79         2.41
+ 10 en_yakin                        3.25             |    0.475      0.174  0.353          1.56         1.41
+ 10 merkezli                        3.50             |    0.570      0.221  0.433          1.35         1.79
+ 10 merkezli +kardeş                3.00  0.03       |    0.613      0.265  0.486          1.36         2.15
+ 10 merkezli +kardeş +geri b.       3.00  0.03   0.0 |    0.613      0.265  0.486          1.36         2.15

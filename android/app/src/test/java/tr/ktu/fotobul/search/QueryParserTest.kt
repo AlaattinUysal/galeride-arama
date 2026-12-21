@@ -37,11 +37,18 @@ class QueryParserTest {
         1 to "kedi", 2 to "köpek", 3 to "kar", 4 to "gün batımı", 5 to "deniz", 6 to "sahil",
         7 to "doğum günü pastası", 8 to "doğum günü", 9 to "martı", 10 to "at", 11 to "çay",
         12 to "kangal", 13 to "ayı", 14 to "sonbahar yaprakları", 15 to "fotoğraf makinesi",
+        16 to "kart", 17 to "kartal", 18 to "yaşlı", 19 to "kadın", 20 to "kız çocuğu", 21 to "erkek",
+        22 to "kırmızı", 23 to "araba", 24 to "dans", 25 to "koşan",
+        // kişisel kavramlar (Yol 2): negatif kimlik, kullanıcının yazdığı ad
+        -1 to "Boncuk", -2 to "annemin evi",
     )
     private val parser = QueryParser(
         QueryParser.buildLexicon(
             roots,
-            synonyms = listOf("tekir" to 1, "plaj" to 6),
+            synonyms = listOf(
+                "tekir" to 1, "plaj" to 6, "kız" to 20, "küçük kız" to 20, "adam" to 21, "dans eden" to 24,
+                "koşuyor" to 25,
+            ),
             hypernyms = listOf("hayvan" to 1, "hayvan" to 2, "hayvan" to 9, "hayvan" to 10, "köpek" to 12),
         ),
         DateExpressionParser(ZoneOffset.UTC),
@@ -49,6 +56,25 @@ class QueryParserTest {
     private val today = LocalDate.of(2026, 12, 17)
 
     private fun ids(q: String) = parser.parse(q, today).terms.map { it.conceptIds }
+
+    // Yol 2: kişisel kavram adı Türkçe eklerle ve yumuşamayla tanınır.
+    @Test fun kisiselKavramEkli() {
+        assertEquals(listOf(setOf(-1), setOf(6)), ids("Boncuk'la sahilde"))
+        assertEquals(listOf(setOf(-1)), ids("boncuğun fotoğrafları"))
+        assertEquals(listOf(setOf(-2), setOf(3)), ids("annemin evinde kar"))
+    }
+
+    // Kullanıcının denediği sorgu: eskiden yalnızca "kadın -> kişi" tanınıyordu.
+    @Test fun yasliKadinVeKucukKiz() =
+        assertEquals(listOf(setOf(18), setOf(19), setOf(20)), ids("yaşlı kadın ve küçük kız"))
+    @Test fun kizlarTekKelime() = assertEquals(listOf(setOf(20)), ids("kızlar"))
+    @Test fun gencKadinSifatAtlanir() {
+        val q = parser.parse("genç kadın", today)
+        assertEquals(listOf(setOf(19)), q.terms.map { it.conceptIds })
+        assertTrue(q.unknown.isEmpty())
+    }
+    @Test fun dansEden() = assertEquals(listOf(setOf(24), setOf(21)), ids("dans eden adam"))
+    @Test fun kirmiziAraba() = assertEquals(listOf(setOf(22), setOf(23)), ids("kırmızı araba"))
 
     @Test fun tekKavram() = assertEquals(listOf(setOf(1)), ids("kedimle"))
     @Test fun ekliVeEsAnlamli() = assertEquals(listOf(setOf(1), setOf(6)), ids("Tekirim plajda"))
@@ -99,6 +125,10 @@ class QueryParserTest {
 
     /** "köpek" hem kök hem kangal'ın üst kavramı: iki giriş birleşir, kangal fotoğrafları da gelir. */
     @Test fun kokVeUstKavramBirlesir() = assertEquals(listOf(setOf(2, 12)), ids("köpeklerim"))
+    // "karda" = kar + da; "kart" yumuşaması (kard + a) seçilmemeli.
+    @Test fun kardaKarDirKartDegil() = assertEquals(listOf(setOf(3), setOf(2, 12)), ids("karda köpek"))
+    @Test fun kartaKarttir() = assertEquals(listOf(setOf(16)), ids("karta"))
+    @Test fun kartalUzunKok() = assertEquals(listOf(setOf(17)), ids("kartalda"))
     @Test fun ayiKavramdir() = assertEquals(listOf(setOf(13)), ids("ayı"))
     @Test fun ocakAyiTarihtir() {
         val q = parser.parse("ocak ayı", today)

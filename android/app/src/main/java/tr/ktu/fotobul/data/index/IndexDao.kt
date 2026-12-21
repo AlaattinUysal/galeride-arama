@@ -59,6 +59,10 @@ interface IndexDao {
     )
     suspend fun tagHits(conceptIds: List<Int>, minZ: Float): List<TagHit>
 
+    /** Tüm galerinin saklı vektörleri, sayfa sayfa (kişisel kavram kalibrasyonu için; model yok). */
+    @Query("SELECT id, vector FROM photo ORDER BY id LIMIT :limit OFFSET :offset")
+    suspend fun vectorPage(limit: Int, offset: Int): List<PhotoVector>
+
     @Query("SELECT id, vector FROM photo WHERE id IN (:ids)")
     suspend fun photoVectors(ids: List<Long>): List<PhotoVector>
 

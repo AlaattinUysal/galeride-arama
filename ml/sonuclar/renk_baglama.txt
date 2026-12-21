@@ -1,0 +1,46 @@
+Renk-nesne bağlama: 30 nesne x 11 renk = 330 hazır vektör
+Ölçüm sorguları (foto, nesne): dev 1253, test 1244
+Her (foto, nesne) için 11 rengin her biri ayrı sorgu; doğru = açıklamada o renkle geçen nesne.
+Şans düzeyi (rastgele tek renk) kesinlik ~ 0.09
+Birleşik skor: s("a red car") + ALFA * s("something red"); telefonda tek vektör (W + ALFA*R) ile iç çarpım.
+
+  dev ALFA=0.0  DELTA=0.0000 kesinlik 0.550 duyarlılık 0.407 F0.5 0.514
+  dev ALFA=0.5  DELTA=0.0000 kesinlik 0.587 duyarlılık 0.435 F0.5 0.549
+  dev ALFA=1.0  DELTA=0.0000 kesinlik 0.610 duyarlılık 0.452 F0.5 0.570
+  dev ALFA=2.0  DELTA=0.0000 kesinlik 0.628 duyarlılık 0.465 F0.5 0.587
+  dev ALFA=4.0  DELTA=0.0000 kesinlik 0.635 duyarlılık 0.471 F0.5 0.594
+  dev ALFA=8.0  DELTA=0.0000 kesinlik 0.638 duyarlılık 0.473 F0.5 0.596
+  dev ALFA=16.0 DELTA=0.0000 kesinlik 0.636 duyarlılık 0.471 F0.5 0.595
+
+Seçilen ALFA=8.0, DELTA=0.0000 (dev F0.5)
+TEST:
+  bağlamasız (yalnız fotoğraf geneli renk)  kesinlik 0.651 duyarlılık 0.488 F0.5 0.610
+  yalnız renk+nesne vektörü                 kesinlik 0.549 duyarlılık 0.411 F0.5 0.515
+  birleşik (SEÇİLEN)                        kesinlik 0.650 duyarlılık 0.487 F0.5 0.609 (tp 808, fp 436, fn 852)
+Not: açıklamalar her rengi saymaz ("siyah-beyaz köpek" bazen yalnız "siyah" yazılır); kesinlik gerçekte daha yüksektir.
+
+Nesne başına test, birleşik (en az 20 sorgu):
+  araba           24 sorgu  kesinlik 0.71 duyarlılık 0.65
+  köpek          494 sorgu  kesinlik 0.79 duyarlılık 0.50
+  kedi            31 sorgu  kesinlik 0.71 duyarlılık 0.42
+  at              25 sorgu  kesinlik 0.80 duyarlılık 0.71
+  kuş             28 sorgu  kesinlik 0.57 duyarlılık 0.40
+  bisiklet        25 sorgu  kesinlik 0.68 duyarlılık 0.59
+  tekne           23 sorgu  kesinlik 0.87 duyarlılık 0.69
+  otobüs          21 sorgu  kesinlik 0.86 duyarlılık 0.60
+  şemsiye         22 sorgu  kesinlik 0.55 duyarlılık 0.44
+  çanta           20 sorgu  kesinlik 0.50 duyarlılık 0.45
+  şapka           75 sorgu  kesinlik 0.40 duyarlılık 0.38
+  mont           133 sorgu  kesinlik 0.54 duyarlılık 0.50
+  elbise          44 sorgu  kesinlik 0.64 duyarlılık 0.60
+  kask            39 sorgu  kesinlik 0.36 duyarlılık 0.32
+  top             41 sorgu  kesinlik 0.27 duyarlılık 0.23
+  çiçek           21 sorgu  kesinlik 0.57 duyarlılık 0.52
+  bina            32 sorgu  kesinlik 0.28 duyarlılık 0.25
+  ayakkabı        24 sorgu  kesinlik 0.33 duyarlılık 0.33
+
+TELEFONDAKİ KURAL (sözlükteki öğrenilmiş renk kavramları; DELTA dev'de seçildi):
+  eşik (bağlamasız)                 dev F0.5 0.634 | TEST kesinlik 0.674 duyarlılık 0.516 F0.5 0.635
+  baskın-ham         (DELTA=0.0)    dev F0.5 0.617 | TEST kesinlik 0.659 duyarlılık 0.494 F0.5 0.618
+  baskın-z           (DELTA=0.0)    dev F0.5 0.580 | TEST kesinlik 0.636 duyarlılık 0.477 F0.5 0.596
+Seçilen telefon kuralı: eşik (bağlamasız) -> {'olcut': 'yok', 'fark': 0.0}

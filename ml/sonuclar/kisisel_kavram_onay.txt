@@ -1,0 +1,81 @@
+Yol 2 iyileştirmesi (2): kullanıcı onayıyla örnek büyütme (A) ve "kısmen" bandı (B) (Rapor 1.1.3).
+
+A) Onay turları: kavram 3 örnekle başlar. Her turda uygulama, henüz sorulmamış ve z >= 2.0 olan en benzer
+   8 fotoğrafı "Bunlar da X mi?" diye sorar. Benzetimdeki kullanıcı doğru cevap verir (gerçek etiket):
+   "evet" -> örnek olur, "hayır" -> reddedilir (sonuçlardan çıkar). Kavram vektörü her turdan sonra yeniden
+   hesaplanır (merkezli prototip, telefondakiyle aynı; aramada model yok).
+   Değişken: +olumsuz rakip = reddedilen fotoğrafların merkezli ortalaması bir "rakip" gibi kullanılır;
+   fotoğraf kavrama ancak kavrama rakipten daha yakınsa girer (kardeş kuralının aynısı, fark >= 0).
+B) Kısmen bandı: tam sonuç z >= 3.0; 2.0 <= z < 3.0 olanlar "kısmen eşleşenler" bölümünde gösterilir.
+   Bandın isabeti ayrıca verilir (tam bölüm değişmez).
+Ölçüm iki yerde:
+  sonradan eklenen : kavram kurulduktan SONRA galeriye giren fotoğraflar (genelleme; sorulmadılar)
+  kullanıcının gördüğü: kavram kurulurken var olan galeride sonuç listesi (onaylananlar dahil, ilk örnekler hariç)
+
+Places365 benzetimi: 394 deneme (test sınıfları), galeri 1000 (600 mevcut + 400 sonradan), hedef 20 + 2 kardeş x 20, 3 örnekle başlangıç; değerler kavram başına ortalama
+tur  soru  evet olumsuz rakip      bölüm | sonradan eklenen: kesinlik duyarlılık doğru yanlış | kullanıcının gördüğü: kesinlik duyarlılık doğru yanlış
+  0   0.0   0.0         hayır        tam |                   0.562      0.278    2.19    1.71 |    0.562      0.279    3.38    2.63
+  0   0.0   0.0         hayır     kısmen |                   0.187      0.127    1.00    4.36 |    0.198      0.135    1.63    6.61
+  0   0.0   0.0         hayır tam+kısmen |                   0.345      0.405    3.19    6.07 | 
+
+  1   8.0   3.8         hayır        tam |                   0.549      0.361    2.84    2.33 |    0.800      0.416    5.04    1.26
+  1   8.0   3.8         hayır     kısmen |                   0.209      0.156    1.23    4.64 |    0.219      0.146    1.76    6.28
+  1   8.0   3.8         hayır tam+kısmen |                   0.368      0.516    4.07    6.98 | 
+  1   8.0   3.8          evet        tam |                   0.629      0.305    2.41    1.42 |    0.850      0.397    4.81    0.85
+  1   8.0   3.8          evet     kısmen |                   0.234      0.120    0.95    3.10 |    0.241      0.110    1.34    4.20
+  1   8.0   3.8          evet tam+kısmen |                   0.426      0.425    3.35    4.52 | 
+
+  2  16.0   6.4         hayır        tam |                   0.548      0.388    3.06    2.52 |    0.957      0.546    6.61    0.29
+  2  16.0   6.4         hayır     kısmen |                   0.218      0.167    1.32    4.74 |    0.199      0.105    1.28    5.15
+  2  16.0   6.4         hayır tam+kısmen |                   0.376      0.556    4.38    7.26 | 
+  2  16.0   6.4          evet        tam |                   0.665      0.313    2.47    1.25 |    0.980      0.542    6.56    0.14
+  2  16.0   6.4          evet     kısmen |                   0.247      0.115    0.90    2.76 |    0.233      0.075    0.91    3.01
+  2  16.0   6.4          evet tam+kısmen |                   0.457      0.428    3.37    4.00 | 
+
+  3  23.8   7.9         hayır        tam |                   0.555      0.395    3.11    2.49 |    0.996      0.656    7.95    0.03
+  3  23.8   7.9         hayır     kısmen |                   0.223      0.178    1.40    4.90 |    0.175      0.054    0.65    3.09
+  3  23.8   7.9         hayır tam+kısmen |                   0.379      0.573    4.52    7.39 | 
+  3  23.8   7.9          evet        tam |                   0.678      0.315    2.48    1.18 |    0.998      0.656    7.95    0.02
+  3  23.8   7.9          evet     kısmen |                   0.278      0.117    0.92    2.38 |    0.213      0.039    0.47    1.73
+  3  23.8   7.9          evet tam+kısmen |                   0.488      0.431    3.40    3.56 | 
+
+  5  33.0   9.2         hayır        tam |                   0.566      0.397    3.13    2.40 |    1.000      0.762    9.24    0.00
+  5  33.0   9.2         hayır     kısmen |                   0.225      0.191    1.50    5.18 |    0.222      0.005    0.06    0.20
+  5  33.0   9.2         hayır tam+kısmen |                   0.379      0.588    4.63    7.57 | 
+  5  33.0   9.2          evet        tam |                   0.682      0.320    2.53    1.18 |    1.000      0.762    9.24    0.00
+  5  33.0   9.2          evet     kısmen |                   0.292      0.121    0.96    2.32 |    0.222      0.003    0.04    0.14
+  5  33.0   9.2          evet tam+kısmen |                   0.499      0.442    3.48    3.50 | 
+
+Emülatör galerisi: 137 deneme (10 kavram), galeri 300 (180 mevcut + 120 sonradan), kardeş yok, 3 örnekle başlangıç
+tur  soru  evet olumsuz rakip      bölüm | sonradan eklenen: kesinlik duyarlılık doğru yanlış | kullanıcının gördüğü: kesinlik duyarlılık doğru yanlış
+  0   0.0   0.0         hayır        tam |                   0.922      0.086    0.61    0.05 |    0.898      0.091    0.71    0.08
+  0   0.0   0.0         hayır     kısmen |                   0.644      0.414    2.90    1.60 |    0.562      0.376    2.92    2.28
+  0   0.0   0.0         hayır tam+kısmen |                   0.680      0.500    3.50    1.65 | 
+
+  1   5.7   3.5         hayır        tam |                   0.942      0.119    0.83    0.05 |    1.000      0.450    3.49    0.00
+  1   5.7   3.5         hayır     kısmen |                   0.636      0.397    2.78    1.59 |    0.485      0.078    0.61    0.64
+  1   5.7   3.5         hayır tam+kısmen |                   0.688      0.516    3.61    1.64 | 
+  1   5.7   3.5          evet        tam |                   0.949      0.117    0.82    0.04 |    1.000      0.450    3.49    0.00
+  1   5.7   3.5          evet     kısmen |                   0.640      0.311    2.18    1.23 |    0.510      0.071    0.55    0.53
+  1   5.7   3.5          evet tam+kısmen |                   0.703      0.428    3.00    1.27 | 
+
+  2   6.9   4.1         hayır        tam |                   0.944      0.122    0.85    0.05 |    1.000      0.528    4.09    0.00
+  2   6.9   4.1         hayır     kısmen |                   0.645      0.397    2.78    1.53 |    0.613      0.018    0.14    0.09
+  2   6.9   4.1         hayır tam+kısmen |                   0.697      0.519    3.64    1.58 | 
+  2   6.9   4.1          evet        tam |                   0.948      0.114    0.80    0.04 |    1.000      0.528    4.09    0.00
+  2   6.9   4.1          evet     kısmen |                   0.657      0.301    2.11    1.10 |    0.538      0.013    0.10    0.09
+  2   6.9   4.1          evet tam+kısmen |                   0.717      0.415    2.91    1.15 | 
+
+  3   7.2   4.2         hayır        tam |                   0.937      0.124    0.87    0.06 |    1.000      0.546    4.23    0.00
+  3   7.2   4.2         hayır     kısmen |                   0.646      0.400    2.80    1.53 |    0.667      0.004    0.03    0.01
+  3   7.2   4.2         hayır tam+kısmen |                   0.698      0.524    3.67    1.59 | 
+  3   7.2   4.2          evet        tam |                   0.940      0.114    0.80    0.05 |    1.000      0.546    4.23    0.00
+  3   7.2   4.2          evet     kısmen |                   0.661      0.303    2.12    1.09 |    0.600      0.003    0.02    0.01
+  3   7.2   4.2          evet tam+kısmen |                   0.719      0.417    2.92    1.14 | 
+
+  5   7.2   4.3         hayır        tam |                   0.938      0.125    0.88    0.06 |    1.000      0.551    4.28    0.00
+  5   7.2   4.3         hayır     kısmen |                   0.648      0.400    2.80    1.53 |    0.000      0.000    0.00    0.00
+  5   7.2   4.3         hayır tam+kısmen |                   0.699      0.525    3.68    1.58 | 
+  5   7.2   4.3          evet        tam |                   0.940      0.115    0.80    0.05 |    1.000      0.551    4.28    0.00
+  5   7.2   4.3          evet     kısmen |                   0.662      0.304    2.13    1.09 |    0.000      0.000    0.00    0.00
+  5   7.2   4.3          evet tam+kısmen |                   0.720      0.419    2.93    1.14 | 

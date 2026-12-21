@@ -42,6 +42,8 @@ class QueryParser(lexicon: List<Lexeme>, private val dates: DateExpressionParser
         "olan", "olduğu", "en", "çok", "az", "ben", "benim", "biz", "bizim", "sen", "senin", "onun",
         "göster", "bul", "getir", "ara", "tüm", "bütün", "hepsi", "var", "ait", "iki", "üç", "birkaç",
         "içinde", "yanında", "önünde", "arkasında", "üstünde", "altında", "üzerinde", "eski", "yeni",
+        // sıfat ve yardımcı fiiller: "küçük kız", "genç kadın", "dans eden" (anlamı kavramın kendisi taşır)
+        "küçük", "büyük", "genç", "eden", "yapan", "ediyor", "yapıyor",
     )
     private val stopRoots = listOf("fotoğraf", "foto", "resim", "görüntü", "görsel", "kare", "şey")
 
@@ -62,10 +64,14 @@ class QueryParser(lexicon: List<Lexeme>, private val dates: DateExpressionParser
         val word = tokens[i]
         val cands = singles.mapNotNull { lx ->
             val root = lx.tokens[0]
+            // Öncelik: tam kelime > kök aynen + ek > yumuşamış kök + ek; eşitlikte uzun kök.
             when {
                 word == root -> Candidate(lx, 1000 + root.length)
-                SuffixMatcher.matches(word, root) -> Candidate(lx, root.length)
-                else -> null
+                else -> when (SuffixMatcher.match(word, root)) {
+                    SuffixMatcher.Match.DIRECT -> Candidate(lx, 500 + root.length)
+                    SuffixMatcher.Match.SOFTENED -> Candidate(lx, root.length)
+                    SuffixMatcher.Match.NONE -> null
+                }
             }
         }
         if (cands.isEmpty()) return null

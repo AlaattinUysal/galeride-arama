@@ -1,10 +1,11 @@
-"""Kullanıcı testlerinde bildirilen hataların kontrol listesi (emülatördeki 200 fotoğraf).
+"""Kullanıcı testlerinde bildirilen hataların kontrol listesi (emülatördeki 300 fotoğraf).
 
 Telefondaki arama mantığını birebir taklit eder: kavrama özel eşik (z, ham skor), sorgu-duyarlı rakip
 grubu kuralı, tam/kısmi eşleşme. Her sözlük değişikliğinden sonra çalıştırılır.
 Kullanım:
-  ml/.venv/Scripts/python -I ml/scripts/kontrol_listesi.py
+  ml/.venv/Scripts/python -I ml/scripts/kontrol_listesi.py [--vektorler ...] [--esikler ...] [--ozet ...]
 """
+import argparse
 import os
 import sys
 from pathlib import Path
@@ -29,21 +30,28 @@ FOTOGRAFLAR = {
     "2844641033_dab3715a99.jpg": "kumda oynayan çocuk (kar/banyo olmamalı)",
     "2436081047_bca044c1d3.jpg": "salıncaktan atlayan kız (bisiklet olmamalı)",
     "2900274587_f2cbca4c58.jpg": "su üstünde gün batımı",
+    "138718600_f430ebca17.jpg": "çimde oturan iki kız, bisikletler (park olmamalı)",
+    "2762301555_48a0d0aa24.jpg": "havluya sarılı bebek, havuz (gülen/güneş gözlüğü olmamalı)",
 }
 
 
 def main():
-    kv = np.load(KOK / "models" / "kavram_vektorleri_v1.npz")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--vektorler", default=str(KOK / "models" / "kavram_vektorleri_v1_ogrenilmis.npz"))
+    ap.add_argument("--esikler", default=str(KOK / "sonuclar" / "esikler_v1.csv"))
+    ap.add_argument("--ozet", default=str(KOK / "sonuclar" / "esik_secimi_ozet.txt"))
+    a = ap.parse_args()
+    kv = np.load(a.vektorler)
     kokler, gruplar, K = list(kv["kokler"]), kv["gruplar"], kv["vektorler"]
-    e = pd.read_csv(KOK / "sonuclar" / "esikler_v1.csv", keep_default_na=False)
-    ozet = (KOK / "sonuclar" / "esik_secimi_ozet.txt").read_text(encoding="utf-8")
+    e = pd.read_csv(a.esikler, keep_default_na=False)
+    ozet = Path(a.ozet).read_text(encoding="utf-8")
     g = float(ozet.split("rakip farkı G=")[1].split(",")[0])
     mu, sd = e["merkez"].to_numpy(), e["olcek"].to_numpy()
     tz, ts = e["minZ"].to_numpy(), e["minScore"].to_numpy()
     kj = {k: j for j, k in enumerate(kokler)}
 
     f = np.load(KOK / "models" / "flickr8k_vektorleri.npz")
-    emu = set(os.listdir(KOK / "data" / "emulator_200"))
+    emu = set(os.listdir(KOK / "data" / "emulator_300"))
     sec = np.array([a in emu for a in f["adlar"]])
     adlar, S = f["adlar"][sec], f["vektorler"][sec] @ K.T
     Z = (S - mu) / sd

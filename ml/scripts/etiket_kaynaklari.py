@@ -34,7 +34,7 @@ COCO = {
     "potted plant": ["saksı bitkisi"], "bed": ["yatak"], "dining table": ["masa"], "toilet": ["klozet"],
     "tv": ["televizyon"], "laptop": ["bilgisayar"], "cell phone": ["telefon"], "oven": ["fırın"],
     "sink": ["lavabo"], "refrigerator": ["buzdolabı"], "book": ["kitap"], "clock": ["saat"],
-    "vase": ["vazo"], "teddy bear": ["oyuncak ayı"],
+    "vase": ["vazo"], "teddy bear": ["oyuncak ayı"], "bench": ["bank"],
 }
 # COCO'da bir kavramın alt türü ayrı işaretlenmediği için o kavramın ölçümünden çıkarılacak sınıflar yok;
 # ancak bazı kavramlar COCO sınıfının üst kümesidir (çanta: sırt çantası/valiz de çantadır) -> ölçüm dışı.
@@ -119,7 +119,7 @@ ANAHTAR = {
     "kaya": "rock rocks rocky boulder boulders", "su": "water", "dalga": "wave waves", "havuz": "pool",
     "top": "ball", "kask": "helmet helmets", "şapka": "hat hats cap", "mont": "jacket coat",
     "güneş gözlüğü": "sunglasses", "basketbol": "basketball", "tenis": "tennis", "voleybol": "volleyball",
-    "yüzme": "swimming swims swim swimmer", "koşu": "race marathon runners jogging",
+    "yüzme": "swimming swims swim swimmer", "koşu": "marathon runners jogging jogger joggers|foot race|running race",
     "kayak": "ski skiing skier skiers skis", "sörf": "surf surfer surfers surfing surfboard",
     "tırmanış": "climbing climber climbs|rock climbing", "dalış": "scuba diver divers",
     "kaykay": "skateboard skateboarder skateboarding skateboards",
@@ -132,10 +132,62 @@ ANAHTAR = {
     "banyo": "bathroom", "yatak odası": "bedroom", "salon": "|living room", "ofis": "office",
     "restoran": "restaurant", "kafe": "cafe|coffee shop", "havalimanı": "airport", "market": "grocery supermarket",
     "pizza": "pizza", "pasta": "cake cakes", "kitap": "book books", "telefon": "phone|cell phone",
-    "bilgisayar": "laptop computer", "saat": "clock watch", "selfie": "selfie", "gülen insan": "smiling smiles smile",
+    "bilgisayar": "laptop computer", "saat": "clock clocks wristwatch|a watch|his watch|her watch|wrist watch", "selfie": "selfie", "gülen insan": "smiling smiles smile",
     "uçak": "airplane plane jet", "kamyon": "truck trucks", "tavşan": "rabbit bunny", "fil": "elephant elephants",
     "zürafa": "giraffe giraffes", "zebra": "zebra zebras", "ayı": "bear bears", "sincap": "squirrel",
     "kelebek": "butterfly", "balık": "fish", "yumurta": "egg eggs", "ekmek": "bread", "dondurma": "|ice cream",
+    # 2026-12-20 kapsam analizi: açıklamalarda sık geçip sözlükte karşılığı olmayanlar
+    "kadın": "woman women lady ladies", "erkek": "man men guy guys gentleman",
+    "yaşlı": "elderly grandmother grandfather grandma grandpa|old man|old men|old woman|old women|old lady|old ladies|"
+             "older man|older men|older woman|older women|older lady|older ladies|old couple|older couple|"
+             "older person|older people|elderly man|elderly woman|senior citizen|senior citizens",
+    "kız çocuğu": "|little girl|little girls|young girl|young girls|small girl|small girls|toddler girl|baby girl",
+    "erkek çocuğu": "|little boy|little boys|young boy|young boys|small boy|small boys|toddler boy|baby boy",
+    "koşan": "running runs run sprinting sprints jogging jogs", "atlayan": "jumping jumps jump leaps leaping leap jumped midair",
+    "oturan": "sitting sits sit seated", "yürüyen": "walking walks walk strolling strolls",
+    "dans": "dancing dances dance dancer dancers", "bank": "bench benches",
+    "kırmızı": "red", "beyaz": "white", "siyah": "black", "mavi": "blue", "yeşil": "green", "sarı": "yellow",
+    "kahverengi": "brown", "turuncu": "orange", "pembe": "pink", "mor": "purple", "gri": "gray grey",
+}
+
+
+# Eş sesli / birleşik ifade temizliği: anahtar kelime bu ifadelerin içinde geçiyorsa kavram anlamına
+# gelmez (Türkçede ayrı kelimedir). Eşleştirmeden önce açıklamadan silinir. Kaynak: tüm anahtarların
+# açıklamalardaki önceki/sonraki kelime bağlamları tarandı (2026-12-20). Ayrıca "watch" (izlemek) saat'ten,
+# "race" (yarış) koşu'dan anahtar olarak çıkarıldı.
+HARIC = {
+    "park": r"skate ?parks?|skating parks?|skateboard(ing)? parks?|amusement parks?|theme parks?|water ?parks?|"
+            r"snow parks?|bike parks?|sprinkler parks?|baseball parks?|ball ?parks?|car parks?|trailer parks?|park rides?",
+    "tenis": r"tennis balls?|tennis shoes?",
+    "çift": r"couple of",
+    "dağ": r"mountain bik(e|es|er|ers|ing)",
+    "bisiklet": r"dirt bikes?|motocross bikes?",
+    "araba": r"toy cars?|subway cars?|train cars?|roller coaster cars?",
+    "kamyon": r"toy trucks?",
+    "at": r"toy horses?|rocking horses?|horse statues?",
+    "inek": r"cow statues?",
+    "ayı": r"teddy bears?|stuffed bears?|bear statues?",
+    "maymun": r"monkey bars?",
+    "tavşan": r"bunny ears?",
+    "tavuk": r"rubber chickens?",
+    "ördek": r"rubber duck(s|ies|y)?",
+    "balon": r"water balloons?",
+    "bayrak": r"flag football",
+    "uçak": r"jet ?ski(s|ing|er|ers)?|jets? of|jet[- ]black|toy (air)?planes?",
+    "kayak": r"jet ?ski(s|ing|er|ers)?|water ?ski(s|ing|er|ers)?",
+    "yüzme": r"swimming pools?|swim(ming)? trunks|swim(ming)? ?suits?|swim(ming)? shorts|swim(ming)? caps?|swim(ming)? goggles",
+    "mont": r"life jackets?|life vests?",
+    "dalga": r"waves (his|her|their)|waves? (to|at) (the )?(camera|crowd|someone|people|onlookers|spectators|photographer)|waving",
+    "su": r"water bottles?|water balloons?|water guns?|water pistols?",
+    "havuz": r"pool tables?|pool cues?|pool sticks?",
+    "bebek": r"baby pools?|baby ducks?|baby birds?|baby goats?|baby kangaroos?",
+    "aile": r"family rooms?",
+    "ofis": r"office buildings?",
+    "market": r"grocery bags?|grocery carts?",
+    "erkek": r"snow ?m[ae]n",
+    "koşan": r"running water|running shoes?|running shorts|run[- ]down|ski runs?|home runs?",
+    "siyah": r"black and white (photo|picture|image|photograph)s?",
+    "beyaz": r"black and white (photo|picture|image|photograph)s?",
 }
 
 
@@ -156,7 +208,8 @@ def zayif(adlar, aciklamalar, kokler):
         if k not in ANAHTAR:
             continue
         d = re.compile(r"\b(" + "|".join(map(re.escape, _anahtar_kelimeler(ANAHTAR[k]))) + r")\b")
-        Y[:, j] = [any(d.search(c) for c in aciklamalar.get(a, ())) for a in adlar]
+        h = re.compile(r"\b(" + HARIC[k] + r")\b") if k in HARIC else None
+        Y[:, j] = [any(d.search(h.sub(" ", c) if h else c) for c in aciklamalar.get(a, ())) for a in adlar]
         M[:, j] = True
     return Y, M
 

@@ -1,0 +1,152 @@
+kok,dev_ap_metin,dev_ap_ogrenilmis,ogrenilmis,kosinus_metinle
+kişi,0.865,0.992,True,0.951
+bebek,0.58,0.695,True,0.895
+çocuk,0.752,0.868,True,0.965
+kalabalık,0.499,0.603,True,0.95
+gülen insan,0.372,0.47,True,0.922
+kedi,0.886,0.908,True,0.975
+köpek,0.979,0.99,True,0.979
+kuş,0.894,0.924,True,0.939
+at,0.752,0.851,True,0.947
+inek,0.909,0.956,True,0.964
+koyun,0.985,0.992,True,0.972
+pizza,0.95,0.947,False,1.0
+pasta,0.945,0.972,True,0.971
+deniz,0.677,0.818,True,0.963
+sahil,0.599,0.888,True,0.957
+dağ,0.574,0.837,True,0.957
+orman,0.595,0.801,True,0.956
+göl,0.444,0.713,True,0.951
+nehir,0.516,0.724,True,0.952
+şelale,0.919,0.945,True,0.98
+gün batımı,0.909,0.925,True,0.971
+kar,0.662,0.94,True,0.963
+yağmur,0.758,0.646,False,1.0
+çiçek,0.658,0.796,True,0.915
+ağaç,0.339,0.421,True,0.938
+gece,0.741,0.838,True,0.955
+şehir,0.419,0.732,True,0.942
+sokak,0.385,0.776,True,0.945
+bina,0.542,0.625,True,0.941
+köprü,0.716,0.85,True,0.941
+cami,0.843,0.935,True,0.962
+kilise,0.743,0.85,True,0.95
+kale,0.886,0.882,False,1.0
+müze,0.312,0.588,True,0.901
+park,0.27,0.599,True,0.935
+kafe,0.812,0.857,True,0.96
+restoran,0.64,0.753,True,0.952
+stadyum,0.74,0.994,True,0.97
+havalimanı,0.745,0.932,True,0.961
+pazar,0.754,0.811,True,0.958
+ev,0.594,0.771,True,0.951
+mutfak,0.892,0.949,True,0.958
+salon,0.838,0.908,True,0.958
+yatak odası,0.943,0.965,True,0.974
+banyo,0.949,0.979,True,0.974
+koltuk,0.723,0.827,True,0.928
+yatak,0.791,0.832,True,0.954
+masa,0.554,0.686,True,0.948
+araba,0.744,0.819,True,0.933
+otobüs,0.915,0.928,True,0.964
+tren,0.9,0.918,True,0.967
+uçak,0.812,0.821,True,0.959
+tekne,0.887,0.925,True,0.946
+bisiklet,0.818,0.896,True,0.958
+motosiklet,0.924,0.94,True,0.97
+telefon,0.653,0.705,True,0.945
+bilgisayar,0.899,0.917,True,0.97
+kitap,0.777,0.87,True,0.933
+çanta,0.388,0.575,True,0.901
+gözlük,0.459,0.563,True,0.903
+futbol maçı,0.789,0.871,True,0.948
+aile,0.367,0.413,True,0.91
+çift,0.471,0.515,True,0.901
+polis,0.626,0.632,True,0.941
+fil,0.998,1.0,True,0.983
+zürafa,0.996,0.997,True,0.986
+zebra,1.0,1.0,True,0.988
+tost,0.854,0.886,True,0.971
+ekmek,0.643,0.73,True,0.947
+muz,0.987,0.997,True,0.975
+kum,0.566,0.712,True,0.939
+çim,0.201,0.814,True,0.945
+kaya,0.659,0.782,True,0.933
+çöl,0.807,0.879,True,0.959
+mağara,0.932,0.963,True,0.971
+ada,0.854,0.923,True,0.976
+tarla,0.848,0.902,True,0.966
+dalga,0.742,0.912,True,0.952
+su,0.687,0.818,True,0.952
+havuz,0.882,0.944,True,0.96
+bahçe,0.79,0.869,True,0.96
+oyun parkı,0.547,0.815,True,0.932
+alışveriş merkezi,0.835,0.871,True,0.964
+market,0.899,0.949,True,0.98
+istasyon,0.923,0.967,True,0.971
+liman,0.816,0.869,True,0.978
+sınıf,0.757,0.9,True,0.954
+ofis,0.717,0.831,True,0.95
+kütüphane,0.791,0.899,True,0.962
+spor salonu,0.955,0.988,True,0.981
+meydan,0.483,0.635,True,0.953
+çeşme,0.427,0.708,True,0.912
+lunapark,0.887,0.926,True,0.96
+akvaryum,0.959,0.962,True,0.976
+otopark,0.583,0.724,True,0.941
+benzin istasyonu,0.93,0.939,True,0.976
+iskele,0.881,0.94,True,0.974
+deniz feneri,0.996,0.997,True,0.98
+köy,0.765,0.918,True,0.955
+yol,0.882,0.939,True,0.958
+inşaat,0.918,0.912,False,1.0
+antik kent,0.645,0.851,True,0.937
+sandalye,0.459,0.593,True,0.896
+buzdolabı,0.71,0.727,True,0.954
+fırın,0.816,0.863,True,0.962
+televizyon,0.716,0.897,True,0.941
+lavabo,0.904,0.915,True,0.961
+klozet,0.985,0.992,True,0.986
+fincan,0.451,0.846,True,0.927
+kamyon,0.83,0.872,True,0.937
+kaykay,0.787,0.876,True,0.942
+şemsiye,0.931,0.955,True,0.954
+valiz,0.929,0.948,True,0.967
+top,0.411,0.621,True,0.931
+oyuncak ayı,0.935,0.954,True,0.97
+gitar,0.895,0.96,True,0.949
+bayrak,0.656,0.68,True,0.934
+şapka,0.437,0.518,True,0.925
+mont,0.366,0.454,True,0.922
+kask,0.451,0.632,True,0.936
+güneş gözlüğü,0.557,0.59,True,0.892
+piknik,0.73,0.911,True,0.952
+kamp,0.802,0.895,True,0.961
+basketbol,0.899,0.913,True,0.962
+tenis,0.928,0.987,True,0.932
+yüzme,0.574,0.742,True,0.933
+kayak,0.804,0.873,True,0.959
+sörf,0.798,0.859,True,0.954
+tırmanış,0.646,0.693,True,0.9
+kadın,0.522,0.745,True,0.951
+erkek,0.697,0.847,True,0.96
+yaşlı,0.468,0.587,True,0.916
+kız çocuğu,0.58,0.711,True,0.948
+erkek çocuğu,0.554,0.706,True,0.953
+koşan,0.531,0.653,True,0.944
+atlayan,0.492,0.659,True,0.95
+oturan,0.374,0.643,True,0.923
+yürüyen,0.267,0.461,True,0.934
+dans,0.545,0.625,True,0.934
+bank,0.636,0.715,True,0.934
+kırmızı,0.42,0.601,True,0.949
+beyaz,0.35,0.629,True,0.949
+siyah,0.335,0.646,True,0.949
+mavi,0.257,0.491,True,0.94
+yeşil,0.312,0.484,True,0.937
+sarı,0.249,0.481,True,0.935
+kahverengi,0.269,0.666,True,0.952
+turuncu,0.241,0.43,True,0.907
+pembe,0.452,0.575,True,0.921
+mor,0.455,0.599,True,0.911
+gri,0.137,0.268,True,0.896

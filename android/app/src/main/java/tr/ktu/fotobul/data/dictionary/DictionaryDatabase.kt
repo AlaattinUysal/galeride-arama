@@ -19,7 +19,7 @@ abstract class DictionaryDatabase : RoomDatabase() {
     abstract fun dao(): DictionaryDao
 
     companion object {
-        const val VERSION = 3
+        const val VERSION = 7
         const val ASSET = "sozluk.db"
 
         fun create(context: Context): DictionaryDatabase =

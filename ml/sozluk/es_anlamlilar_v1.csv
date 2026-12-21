@@ -16,12 +16,8 @@ piliç,tavuk
 horoz,tavuk
 civciv,tavuk
 insan,kişi
-adam,kişi
-kadın,kişi
-erkek,kişi
-oğlan,çocuk
-kız çocuğu,çocuk
-erkek çocuğu,çocuk
+adam,erkek
+oğlan,erkek çocuğu
 özçekim,selfie
 toplu fotoğraf,grup fotoğrafı
 arkadaşlar,grup fotoğrafı
@@ -288,3 +284,38 @@ sörfçü,sörf
 tüplü dalış,dalış
 tırmanma,tırmanış
 dağcılık,tırmanış
+kız,kız çocuğu
+küçük kız,kız çocuğu
+kız çocuk,kız çocuğu
+küçük oğlan,erkek çocuğu
+erkek çocuk,erkek çocuğu
+bayan,kadın
+hanım,kadın
+nine,yaşlı
+dede,yaşlı
+büyükanne,yaşlı
+büyükbaba,yaşlı
+anneanne,yaşlı
+babaanne,yaşlı
+ihtiyar,yaşlı
+koşuyor,koşan
+koşarken,koşan
+koşturan,koşan
+koşma,koşan
+atlıyor,atlayan
+atlarken,atlayan
+zıplayan,atlayan
+zıplıyor,atlayan
+sıçrayan,atlayan
+atlama,atlayan
+oturuyor,oturan
+otururken,oturan
+oturmuş,oturan
+yürüyor,yürüyen
+yürürken,yürüyen
+yürüyüş,yürüyen
+yürüme,yürüyen
+dans eden,dans
+dansçı,dans
+dans ediyor,dans
+lacivert,mavi

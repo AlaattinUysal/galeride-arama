@@ -27,6 +27,6 @@ class CategoryRule(concepts: List<Concept>) {
             if (other.id == conceptId || other.id in queryConcepts) continue
             rival = maxOf(rival, ConceptTagger.dot(photoVector, other.vector))
         }
-        return rival - own <= maxGap
+        return rival - own <= (c.rivalGap ?: maxGap)
     }
 }

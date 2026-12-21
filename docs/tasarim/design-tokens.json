@@ -1,0 +1,270 @@
+{
+  "app": "FotoBul",
+  "color": {
+    "light": {
+      "primary": "#005F73",
+      "onPrimary": "#FFFFFF",
+      "primaryContainer": "#B8EAFF",
+      "onPrimaryContainer": "#001F28",
+      "secondary": "#4C626B",
+      "onSecondary": "#FFFFFF",
+      "secondaryContainer": "#CFE6F1",
+      "onSecondaryContainer": "#071E26",
+      "tertiary": "#A0411C",
+      "onTertiary": "#FFFFFF",
+      "tertiaryContainer": "#FFDBCF",
+      "onTertiaryContainer": "#3A0B00",
+      "error": "#BA1A1A",
+      "onError": "#FFFFFF",
+      "errorContainer": "#FFDAD6",
+      "onErrorContainer": "#410002",
+      "background": "#F6FAFD",
+      "onBackground": "#171C1F",
+      "surface": "#F6FAFD",
+      "onSurface": "#171C1F",
+      "surfaceVariant": "#DCE3E8",
+      "onSurfaceVariant": "#40484C",
+      "surfaceContainerLowest": "#FFFFFF",
+      "surfaceContainerLow": "#F0F4F7",
+      "surfaceContainer": "#EAEEF1",
+      "surfaceContainerHigh": "#E4E9EC",
+      "surfaceContainerHighest": "#DFE3E6",
+      "outline": "#70787D",
+      "outlineVariant": "#C0C8CC",
+      "inverseSurface": "#2C3134",
+      "inverseOnSurface": "#EDF1F4",
+      "inversePrimary": "#8AD1EC",
+      "scrim": "#000000"
+    },
+    "dark": {
+      "primary": "#8AD1EC",
+      "onPrimary": "#003545",
+      "primaryContainer": "#004D5F",
+      "onPrimaryContainer": "#B8EAFF",
+      "secondary": "#B3CAD4",
+      "onSecondary": "#1D333B",
+      "secondaryContainer": "#344A52",
+      "onSecondaryContainer": "#CFE6F1",
+      "tertiary": "#FFB59D",
+      "onTertiary": "#5D1900",
+      "tertiaryContainer": "#7F2B06",
+      "onTertiaryContainer": "#FFDBCF",
+      "error": "#FFB4AB",
+      "onError": "#690005",
+      "errorContainer": "#93000A",
+      "onErrorContainer": "#FFDAD6",
+      "background": "#0F1417",
+      "onBackground": "#DFE3E6",
+      "surface": "#0F1417",
+      "onSurface": "#DFE3E6",
+      "surfaceVariant": "#40484C",
+      "onSurfaceVariant": "#C0C8CC",
+      "surfaceContainerLowest": "#0A0F11",
+      "surfaceContainerLow": "#171C1F",
+      "surfaceContainer": "#1B2023",
+      "surfaceContainerHigh": "#262B2E",
+      "surfaceContainerHighest": "#303538",
+      "outline": "#8A9296",
+      "outlineVariant": "#40484C",
+      "inverseSurface": "#DFE3E6",
+      "inverseOnSurface": "#2C3134",
+      "inversePrimary": "#005F73",
+      "scrim": "#000000"
+    },
+    "dynamicColor": false
+  },
+  "typography": {
+    "displayLarge": {
+      "fontFamily": "Figtree",
+      "fontSizeSp": 57,
+      "lineHeightSp": 64,
+      "fontWeight": 600,
+      "letterSpacingSp": -0.25
+    },
+    "displayMedium": {
+      "fontFamily": "Figtree",
+      "fontSizeSp": 45,
+      "lineHeightSp": 52,
+      "fontWeight": 600,
+      "letterSpacingSp": 0
+    },
+    "displaySmall": {
+      "fontFamily": "Figtree",
+      "fontSizeSp": 36,
+      "lineHeightSp": 44,
+      "fontWeight": 600,
+      "letterSpacingSp": 0
+    },
+    "headlineLarge": {
+      "fontFamily": "Figtree",
+      "fontSizeSp": 32,
+      "lineHeightSp": 40,
+      "fontWeight": 600,
+      "letterSpacingSp": 0
+    },
+    "headlineMedium": {
+      "fontFamily": "Figtree",
+      "fontSizeSp": 28,
+      "lineHeightSp": 36,
+      "fontWeight": 600,
+      "letterSpacingSp": 0
+    },
+    "headlineSmall": {
+      "fontFamily": "Figtree",
+      "fontSizeSp": 24,
+      "lineHeightSp": 32,
+      "fontWeight": 600,
+      "letterSpacingSp": 0
+    },
+    "titleLarge": {
+      "fontFamily": "Figtree",
+      "fontSizeSp": 22,
+      "lineHeightSp": 28,
+      "fontWeight": 600,
+      "letterSpacingSp": 0
+    },
+    "titleMedium": {
+      "fontFamily": "Roboto",
+      "fontSizeSp": 16,
+      "lineHeightSp": 24,
+      "fontWeight": 500,
+      "letterSpacingSp": 0.15
+    },
+    "titleSmall": {
+      "fontFamily": "Roboto",
+      "fontSizeSp": 14,
+      "lineHeightSp": 20,
+      "fontWeight": 500,
+      "letterSpacingSp": 0.1
+    },
+    "bodyLarge": {
+      "fontFamily": "Roboto",
+      "fontSizeSp": 16,
+      "lineHeightSp": 24,
+      "fontWeight": 400,
+      "letterSpacingSp": 0.5
+    },
+    "bodyMedium": {
+      "fontFamily": "Roboto",
+      "fontSizeSp": 14,
+      "lineHeightSp": 20,
+      "fontWeight": 400,
+      "letterSpacingSp": 0.25
+    },
+    "bodySmall": {
+      "fontFamily": "Roboto",
+      "fontSizeSp": 12,
+      "lineHeightSp": 16,
+      "fontWeight": 400,
+      "letterSpacingSp": 0.4
+    },
+    "labelLarge": {
+      "fontFamily": "Roboto",
+      "fontSizeSp": 14,
+      "lineHeightSp": 20,
+      "fontWeight": 500,
+      "letterSpacingSp": 0.1
+    },
+    "labelMedium": {
+      "fontFamily": "Roboto",
+      "fontSizeSp": 12,
+      "lineHeightSp": 16,
+      "fontWeight": 500,
+      "letterSpacingSp": 0.5
+    },
+    "labelSmall": {
+      "fontFamily": "Roboto",
+      "fontSizeSp": 11,
+      "lineHeightSp": 16,
+      "fontWeight": 500,
+      "letterSpacingSp": 0.5
+    }
+  },
+  "shape": {
+    "extraSmall": 4,
+    "small": 8,
+    "medium": 12,
+    "large": 16,
+    "extraLarge": 28
+  },
+  "spacingDp": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "layout": {
+    "screenMarginDp": 16,
+    "photoGrid": {
+      "columns": 4,
+      "gapDp": 4,
+      "aspectRatio": 1,
+      "cornerDp": 4
+    },
+    "minTouchTargetDp": 48
+  },
+  "chips": {
+    "concept": {
+      "container": "secondaryContainer",
+      "content": "onSecondaryContainer",
+      "icon": "label",
+      "note": "eşleme \"kız → kız çocuğu\": hedef kalın"
+    },
+    "date": {
+      "container": "tertiaryContainer",
+      "content": "onTertiaryContainer",
+      "icon": "event"
+    },
+    "personal": {
+      "container": "primaryContainer",
+      "content": "onPrimaryContainer",
+      "icon": "bookmark"
+    },
+    "unknown": {
+      "container": "errorContainer",
+      "content": "onErrorContainer",
+      "icon": "error",
+      "text": "\"<kelime>: tanınmadı\""
+    },
+    "autocomplete": {
+      "container": "transparent",
+      "border": "outlineVariant",
+      "content": "onSurfaceVariant",
+      "icon": "north_west",
+      "component": "SuggestionChip"
+    },
+    "exampleQuery": {
+      "container": "transparent",
+      "border": "outlineVariant",
+      "content": "onSurface",
+      "icon": "search (primary)",
+      "component": "AssistChip"
+    },
+    "heightDp": 32,
+    "cornerDp": 8,
+    "iconDp": 18
+  },
+  "badges": {
+    "partialMatch": {
+      "container": "inverseSurface @ 88%",
+      "content": "inverseOnSurface",
+      "text": "\"2/3\"",
+      "heightDp": 20,
+      "style": "labelSmall"
+    },
+    "suggestionAdd": {
+      "container": "surfaceContainerLowest @ 92%",
+      "icon": "add (primary)",
+      "sizeDp": 28
+    }
+  },
+  "icons": "Material Symbols Rounded (Compose: androidx.compose.material:material-icons-extended → Icons.Rounded.*)",
+  "appIcon": {
+    "background": "#005F73",
+    "foreground": "#FFFFFF",
+    "accent": "#FF8A65"
+  }
+}

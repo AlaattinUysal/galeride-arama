@@ -42,8 +42,8 @@ def tablolari_kur(con: sqlite3.Connection, sema: dict):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--surum", type=int, default=3, help="DictionaryDatabase.VERSION ile aynı olmalı")
-    ap.add_argument("--kavramlar", default=str(KOK / "models" / "kavram_vektorleri_v1.npz"))
+    ap.add_argument("--surum", type=int, default=7, help="DictionaryDatabase.VERSION ile aynı olmalı")
+    ap.add_argument("--kavramlar", default=str(KOK / "models" / "kavram_vektorleri_v1_ogrenilmis.npz"))
     ap.add_argument("--esikler", default=str(KOK / "sonuclar" / "esikler_v1.csv"))
     ap.add_argument("--ozet", default=str(KOK / "sonuclar" / "esik_secimi_ozet.txt"))
     ap.add_argument("--es_anlamlilar", default=str(KOK / "sozluk" / "es_anlamlilar_v1.csv"))
@@ -99,6 +99,13 @@ def main():
         "rakip_farki": kalibrasyon_bilgisi.split("rakip farkı G=")[1].split(",")[0],
         "olusturulma": dt.datetime.now().isoformat(timespec="seconds"),
     }
+    # Renk + nesne bağlama kuralı (ml/scripts/renk_baglama.py dev bölümünde seçer)
+    kural_dosyasi = KOK / "models" / "renk_kurali.json"
+    if kural_dosyasi.exists():
+        kural = json.loads(kural_dosyasi.read_text(encoding="utf-8"))
+        meta["renk_olcut"] = kural["olcut"]
+        meta["renk_farki"] = str(kural["fark"])
+        print(f"Renk bağlama kuralı: {kural}")
     con.executemany("INSERT INTO meta (key, value) VALUES (?,?)", list(meta.items()))
     con.commit()
     con.execute("VACUUM")

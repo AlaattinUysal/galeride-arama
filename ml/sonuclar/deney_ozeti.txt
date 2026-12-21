@@ -1,0 +1,150 @@
+Eşleşme kalitesi deneyleri (2026-12-19/20) — Rapor 1.1.3
+
+A) Büyük test kümesi: 14.809 fotoğraf (Flickr8k + COCO val + Places365 val test bölümü; eşik seçiminde ve
+   öğrenmede kullanılmadı). Yaygınlık düzeltmeli (hedef %5) makro ortalama, v0 sözlüğündeki 66 ölçülebilir kavram.
+
+   Sistem                                              kesinlik  duyarlılık   F1     F0.5
+   v0  (Flickr kalibrasyonu, kategori kuralı, T=4.5)    0.641     0.648      0.605  0.607
+   v1  metin vektörü, F1 eşik                           0.725     0.626      0.647  0.679
+   v1  öğrenilmiş vektör, F1 eşik, G=0.01               0.807     0.700      0.738  0.774
+   v1  öğrenilmiş vektör, F0.7 eşik, G=0.01             0.841     0.652      0.724  0.785
+   v1  öğrenilmiş vektör, F0.5 eşik, G=0.01  (SEÇİLEN)  0.868     0.610      0.705  0.788
+
+   Ayırma gücü (eşikten bağımsız, dev bölümü ortalama AP, öğrenilen 132 kavram): metin 0.722 -> öğrenilmiş 0.825.
+   Örnek (test, %50 duyarlılıkta kesinlik): çim 0.20->0.84, park 0.24->0.69, sokak 0.38->0.86, sahil 0.60->0.93, kar 0.70->0.97.
+
+B) Kullanıcı testi kümesi: emülatördeki 300 fotoğraf (Flickr8k; hiçbir bölümde kullanılmadı).
+   Etiket: fotoğrafın 5 İngilizce açıklamasında kavramın anahtar kelimesi geçiyor mu (26 kavram).
+
+   Sistem                                     doğru  yanlış  kesinlik
+   İlk sistem (v1 metin, kırpılmış kal., F1)   363    218     0.62
+   v1 metin vektörü, F0.5 + asgari kes. 0.5    ~      ~       (park/çim hiç sonuç vermedi; reddedildi)
+   v1 öğrenilmiş, F1, G=0.01                   458    209     0.69
+   v1 öğrenilmiş, F0.7, G=0.01                 419    160     0.72
+   v1 öğrenilmiş, F0.5, G=0.01  (SEÇİLEN)      386    117     0.77
+
+   Rakip farkı G (öğrenilmiş, F1): 0.0 -> 452/203, 0.01 -> 458/209, 0.03 -> 459/219, 0.05 -> 462/222.
+
+Sınırlılık: açıklama tabanlı etiketler eksiktir (ör. açıklamada "park" geçmeyen oyun alanı yanlış sayılır), bu yüzden
+kesinlik gerçekte olduğundan düşük ölçülür.
+
+C) Eş sesli / birleşik ifade temizliği (2026-12-20, sürüm 6)
+   Sorun: zayıf etiketlerde İngilizce anahtar kelime başka anlamda geçiyordu; Türkçede bunlar ayrı kelimelerdir.
+   Örnek: "watch" (izlemek) -> saat; "race" (yarış) -> koşu; "tennis ball" -> tenis; "swim trunks" -> yüzme;
+   "skate park" -> park; "dirt bike" -> bisiklet; "mountain bike" -> dağ; "jet ski / jet black" -> uçak.
+   Tespit: (1) her anahtarın açıklamalardaki önceki/sonraki kelime bağlamları tarandı; (2) öğrenilmiş vektörün
+   metin vektöründen kayması (kosinüs) sıralandı - en çok kayan kavram saat (0.86), ikinci tenis (0.89) idi.
+   Çözüm: etiket_kaynaklari.HARIC (kavram başına hariç ifadeler), "watch" ve "race" anahtardan çıkarıldı.
+   Etkilenen Flickr pozitifleri: saat 190->3, koşu 210->35, tenis 132->45, yüzme 287->157, park 358->297,
+   uçak 33->19, dağ 356->312, bisiklet 426->396, çift 169->147 (toplam 26 kavram).
+   Yeniden eğitimde yalnız bu 21 kavramın vektörü değişti, diğer 360 kavram birebir aynı; saat, koşu ve ayı
+   metin vektörüne döndü.
+
+   Emülatör 300, temizlenmiş etiketlerle (34 kavram, saat/tenis/koşu/uçak/çift/dalga/araba/aile eklendi):
+   Sistem                     doğru  yanlış
+   İlk sistem                  375    273
+   Sürüm 5 (temizlik öncesi)   396    147
+   Sürüm 6 (temizlik sonrası)  388    122     (saat 6 yanlış -> 0, tenis 2 -> 0, koşu 2 -> 0, su 19 -> 13)
+
+   Büyük test kümesi (14 809 foto, temizlenmiş etiketler, aynı 66 kavram): v0 kesinlik 0.731 F1 0.658 ->
+   v1 kesinlik 0.878 F1 0.715 F0.5 0.799. Güçlü etiketli 109 kavram: kesinlik 0.914 F1 0.773; zayıf 43: 0.802 / 0.527.
+   (Etiketler değiştiği için A bölümündeki sayılarla doğrudan karşılaştırılmamalı.)
+
+D) Sözlük kapsam analizi ve yeni kavramlar (2026-12-20, sürüm 7)
+   Yöntem: Flickr8k + COCO val açıklamalarında (65 474 açıklama) en sık geçip hiçbir kavramın anahtar
+   kelimesi/istemiyle karşılanmayan kelimeler sayıldı (fotoğraf başına). Öne çıkanlar: woman 1248, running 1020,
+   jumping 842, sitting 748, walking 668, renkler (white 2007, black 1835, red 1349, blue 1281), bench 131.
+   Eklenen 22 kavram: kadın, erkek, yaşlı, kız çocuğu, erkek çocuğu; koşan, atlayan, oturan, yürüyen, dans;
+   bank; 11 renk. Eş anlamlılar: adam->erkek, kız/küçük kız->kız çocuğu, nine/dede->yaşlı, dans eden->dans ...
+   "yaşlı" için tek başına "old" kullanılmadı ("two year old", "old building" eş sesli sorunu).
+
+   Eski sorguların korunması: yeni kavramlar eğitime girince eski 381 kavramın vektörleri değişmedi (fark < 2e-6)
+   ama ortak eşik değerleri kaydı (varsayılan eşik 3.75 -> 6.25, asgari skor 0.19 -> 0.18). Bu yüzden eski
+   kavramların eşikleri sürüm 6'ya sabitlendi (scripts/esik_sabitle.py, sonuclar/esikler_v1_sabit_surum6.csv).
+   Doğrulama: emülatördeki 300 fotoğrafta eski 381 kavramın etiketleri birebir aynı (0 fark); 34 kavramda 388/122.
+
+   Yeni kavramlar, emülatör 300 (açıklama etiketine göre; açıklamalar eksik olduğundan "yanlış" fazla sayılır):
+   kadın 31/14, erkek 71/26, kız çocuğu 11/4, erkek çocuğu 21/5, yaşlı 4/5, koşan 24/19, atlayan 17/8,
+   oturan 16/9, yürüyen 13/7, dans 5/2, bank 2/2, siyah 41/2, beyaz 26/4, kahverengi 31/3, kırmızı 19/9, mavi 19/12.
+
+   Renk + nesne bağlama ("kırmızı araba"; scripts/renk_baglama.py, sonuclar/renk_baglama.txt):
+   açıklamasında "<renk> <nesne>" geçen 2 497 (foto, nesne) sorgusu, 11 renk, dev/test.
+     renk+nesne metin vektörü ("a red car")         test kesinlik 0.549
+     fotoğraf geneli renk ("something red")          test kesinlik 0.651
+     ikisinin birleşimi                              test kesinlik 0.650
+     telefondaki öğrenilmiş renk kavramları:
+       eşik, bağlamasız (renk etiketi + nesne etiketi) kesinlik 0.674 duyarlılık 0.516  <- SEÇİLEN
+       baskın renk (ham skor)                         kesinlik 0.659 duyarlılık 0.494
+   Sonuç: bağlama ölçülebilir katkı sağlamadı; telefonda kapalı (meta renk_olcut=yok). Kod duruyor
+   (search/ColorBinding.kt), sözlükten açılabilir. Sınırlılık: fotoğraf düzeyi etiketlerle renk nesneye
+   bağlanamaz; bu, arama anında model çalıştırmamanın bilinen bedelidir.
+
+E) BAĞLAM DESTEKLİ EŞİK DENEMESİ (2026-12-21) — UYGULANMADI
+Sorun: çok terimli sorguda bir terimi eşiğin hemen altında kalan fotoğraf kısmen eşleşene düşüyor
+(kullanıcı testi: "karda köpek" kar z=2.7 skor 0.191 < 0.20; "yaşlı kadın ve küçük kız" yaşlı z=2.8 < 3.0).
+Kural: n-1 terim normal eşikle geçmişse kalan terimin eşikleri d (z birimi) kadar gevşetilir; tek terimli sorgu değişmez.
+Ölçüm (scripts/baglam_esigi.py, sonuclar/baglam_esigi.txt): etiketlerde birlikte geçen 621 çift ve 1138 üçlü sorgu;
+dev'de d seçimi, test ve emülatör 300'de doğrulama.
+  test çiftler : d=0 kesinlik 0.519 | d=0.1 eklenen 949 doğru / 2206 yanlış (eklenen kesinlik 0.30) -> toplam 0.483
+  test üçlüler : d=0 kesinlik 0.403 | d=0.1 eklenen 545 doğru / 1807 yanlış (0.23) -> toplam 0.366
+  emülatör çift: d=0 kesinlik 0.552 | d=0.1 eklenen 116 doğru / 223 yanlış (0.34)
+En küçük gevşetmede bile eklenen her doğru sonuca ~2-3 yanlış sonuç eşlik ediyor; ölçüt (eklenen kesinlik >= mevcut
+kesinlik) hiçbir d'de sağlanmadı. Yorum: kavram eşikleri F-ölçütüyle zaten "sınırdaki ek sonucun kâr/zarar dengesi"
+noktasında seçildiği için, eşiğin hemen altındaki bölgenin kesinliği düşüktür; sorgudaki diğer kavramların varlığı
+bu kesinliği anlamlı ölçüde yükseltmiyor. Karar: kural açılmadı, kesin/kısmen ayrımı değişmedi.
+(Kesinlik değerleri açıklama tabanlı zayıf etiketle ölçüldüğü için mutlak olarak düşük görünür; karşılaştırma görelidir.)
+
+F) GÖRÜNTÜ MODELİ KARŞILAŞTIRMASI (2026-12-21) — scripts/model_karsilastirma.py, sonuclar/model_karsilastirma.txt
+Test bölümünden 3000 fotoğraf (Flickr/COCO/Places, kaynak başına 1000), 149 ölçülebilir kavram, sıfır örnekli metin
+vektörleri (aynı istemler); kavram başına AP (eşikten bağımsız) ve duyarlılık 0.5'teki kesinlik.
+  S0 (şimdiki) 11.4M param  123 ms/görüntü (PC, 8 çekirdek)  mAP 0.531  P@R0.5 0.547  ONNX 46 MB
+  S2           35.8M        418 ms                           mAP 0.569  P@R0.5 0.603  (~140 MB)
+  B            86.3M        302 ms                           mAP 0.567  P@R0.5 0.588  (~345 MB)
+S2 - S0: 90 kavram daha iyi, 17 daha kötü, 42 benzer. Kazanç spor/eşya/mekân/ulaşım/eylemde; renklerde yok.
+Akıl kontrolü: S0 torch ile telefondaki ONNX vektörleri kosinüs 0.9993.
+
+G) YOL 2: ÖRNEK FOTOĞRAFLA KİŞİSEL KAVRAM (2026-12-21) — scripts/kisisel_kavram.py, sonuclar/kisisel_kavram.txt
+Benzetim: Places365 doğrulama; hedef sahne sınıfı = kişisel kavram, en benzer 2 sınıf = kardeş; 1000 fotoğraflık
+galeri (%60 mevcut, %40 sonradan eklenen); dev sınıflarında F0.5 ile seçim, test sınıflarında (197) ölçüm,
+yalnızca SONRADAN EKLENEN fotoğraflarda.
+  k=3 : ortalama P 0.467 R 0.337 | en yakın örnek 0.431/0.313 | merkezli 0.567/0.241 | +kardeş 0.555/0.288
+  k=10: ortalama P 0.464 R 0.297 | en yakın örnek 0.475/0.174 | merkezli 0.570/0.221 | +kardeş 0.613/0.265
+  Geri bildirim (Rocchio, b>0): sonradan eklenen fotoğraflarda kazanç yok (dev'de b=0 seçildi) -> "bu değil"
+  yalnızca o fotoğrafı sonuçtan çıkarır.
+Emülatör galerisi (300, Flickr açıklamaları, 8 kavram x 10 deneme, k=3, merkezli): z>=3.0 P 0.83 R 0.15;
+z>=2.5 P 0.71 R 0.32; z>=2.0 P 0.55 R 0.53. Örnek sayısını 5'e çıkarmak duyarlılığı artırmadı.
+Seçim: merkezli (örnek ortalaması - galeri ortalaması), z>=3.0 (kesinlik öncelikli), kardeş farkı 0.03.
+Duyarlılığı yanlış eklemeden artırmak için önizlemede z 2.0-3.0 arası "bunlar da olabilir mi?" önerileri:
+kullanıcı onaylarsa örnek olur. Sınırlılık: CLIP vektörü "kim"den çok "ne / nasıl bir sahne" bilgisi taşır
+(emülatörde "Karabas" önerilerinin çoğu çimde koşan köpekler).
+Emülatör uçtan uca: kavram ekle -> önizle -> öneri onayla -> kaydet -> "karabasla" 4 sonuç, 68 ms, model yok;
+"piknik" 7 sonuç -> yanlış fotoğrafta "değil" -> 6 sonuç.
+
+H) YOL 2 İYİLEŞTİRME DENEMELERİ (2026-12-21)
+H1) scripts/kisisel_kavram_iyilestirme.py, sonuclar/kisisel_kavram_iyilestirme.txt — iki formül değişikliği:
+  çift kanıt (z>=3 VEYA z>=2.5 + örneklerin ortak sözlük etiketleri) ve telefonda eğitilen lojistik sınıflandırıcı.
+  Seçim dev'de "kesinlik >= taban, en yüksek duyarlılık"; ölçüm test sınıfları ve emülatör galerisi (k=3):
+                     Places P / R / doğru / yanlış      Emülatör P / R / doğru / yanlış
+    taban            0.555 0.288 2.30 1.85              0.824 0.118 1.43 0.31
+    çift kanıt       0.532 0.308 2.47 2.17              0.780 0.186 2.25 0.63
+    sınıflandırıcı   0.615 0.214 1.72 1.07              0.879 0.047 0.57 0.08
+  Karar: ikisi de reddedildi (çift kanıt yanlışı artırıyor, sınıflandırıcı doğruyu azaltıyor).
+H2) scripts/kisisel_kavram_onay.py, sonuclar/kisisel_kavram_onay.txt — kullanıcı onayıyla örnek büyütme:
+  Her turda z>=2.0 olan, sorulmamış en benzer 8 fotoğraf "Bunlar da X mi?" diye sorulur; evet -> örnek,
+  hayır -> reddedilir. +olumsuz rakip: reddedilenlerin merkezli ortalaması rakip; fotoğraf kavrama ancak ona
+  rakipten daha yakınsa girer. Benzetimdeki kullanıcı hep doğru cevap verir.
+  Kullanıcının gördüğü sonuç listesi (kavram kurulurken var olan galeri, ilk 3 örnek hariç):
+    Places   0 tur P 0.562 R 0.279 (3.38 doğru, 2.63 yanlış) | 1 tur (8 soru) 0.850/0.397 | 2 tur 0.980/0.542
+             3 tur (24 soru) 0.998 R 0.656 (7.95 doğru, 0.02 yanlış)
+    Emülatör 0 tur P 0.898 R 0.091 | 1 tur (5.7 soru) 1.000/0.450 | 3 tur (7.2 soru) 1.000/0.546
+  Sonradan eklenen (hiç sorulmamış) fotoğraflar, tam sonuç z>=3:
+    Places   taban 0.562/0.278 (2.19 doğru, 1.71 yanlış); 3 tur +olumsuz rakip 0.678/0.315 (2.48, 1.18);
+             3 tur rakipsiz 0.555/0.395 (3.11, 2.49) -> yanlış arttığı için rakipsiz hali reddedildi
+    Emülatör taban 0.922/0.086 (0.61, 0.05); 3 tur +olumsuz rakip 0.940/0.114 (0.80, 0.05)
+  Kısmen bandı (2.0<=z<3.0, sonradan eklenen): Places kesinlik 0.19-0.29 (kavram başına ~1 doğruya ~4 yanlış),
+  emülatör 0.64-0.66. Bant zor galeride çoğunlukla yanlış getiriyor.
+  Karar: onay turları + olumsuz rakip uygulamaya eklendi; kısmen bandı eklenmedi.
+  Emülatör uçtan uca (2026-12-21, yeni arayüz): "Karabas" 3 siyah köpek örneğiyle başlatıldı -> 1. tur 8 soru
+  (5 evet), 2. tur 5 soru (1 evet), 3. tur 1 soru (0 evet), sorulacak fotoğraf kalmadı. Kaydedilen kavram: 9 örnek,
+  8 "bu değil". "karabasla" 9 sonuç, hepsi siyah köpek, 36 ms (eski akışta 4 sonuç); "karabasla sahilde" 3 sonuç,
+  üçü de sahilde siyah köpek, 43 ms. Sözlük sorguları değişmedi: "karda köpek" 9, "piknik" 6, "bisiklet" 11, "sahil" 25.

@@ -1,19 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Büyüteç simgesi (108dp adaptif ikon, güvenli alan ortada) -->
+<!-- FotoBul simgesi: fotoğraf çerçevesi + büyüteç. 108dp tuval, içerik 66dp güvenli alanda. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp"
-    android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
-    <path
-        android:fillColor="#00000000"
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="6"
-        android:pathData="M48,48m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
-    <path
-        android:fillColor="#00000000"
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="7"
-        android:strokeLineCap="round"
-        android:pathData="M58,58L72,72" />
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M37,33 H65 A6,6 0 0 1 71,39 V61 A6,6 0 0 1 65,67 H37 A6,6 0 0 1 31,61 V39 A6,6 0 0 1 37,33 Z" android:strokeColor="#FFFFFF" android:strokeWidth="4" />
+    <path android:pathData="M35,63 L45.5,51 L52,58 L56.5,53.5 L67,63 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M43.4,42 A3.6,3.6 0 1,0 50.6,42 A3.6,3.6 0 1,0 43.4,42 Z" android:fillColor="#FF8A65" />
+    <path android:pathData="M54.5,62 A9.5,9.5 0 1,0 73.5,62 A9.5,9.5 0 1,0 54.5,62 Z" android:fillColor="#005F73" android:strokeColor="#FF8A65" android:strokeWidth="4.5" />
+    <path android:pathData="M70.8,68.8 L76,74" android:strokeColor="#FF8A65" android:strokeWidth="5.5" android:strokeLineCap="round" />
 </vector>
