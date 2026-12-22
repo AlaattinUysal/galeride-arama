@@ -8,7 +8,7 @@ Kullanıcı galerisindeki fotoğrafları Türkçe doğal dil ile ("sahilde gün 
 ## Temel fikir
 
 1. **Çevrimdışı (bilgisayarda, bir kez):** Türkçe kavram sözlüğü ("kedi", "gün batımı", "doğum günü pastası"…) hazırlanır; her kavramın metin vektörü CLIP metin kodlayıcısıyla hesaplanıp uygulamaya dosya olarak gömülür. Metin kodlayıcı uygulamaya girmez.
-2. **Önceden indeksleme (telefonda, arka planda):** Her fotoğraf bir kez işlenir → CLIP görsel vektörü → kavram vektörleriyle benzerlik → Türkçe etiketler + skorlar; EXIF tarih/konum (+ isteğe bağlı ML Kit OCR) → Room veritabanı (ters indeks).
+2. **Önceden indeksleme (telefonda, arka planda):** Her fotoğraf bir kez işlenir → CLIP görsel vektörü → kavram vektörleriyle benzerlik → Türkçe etiketler + skorlar; EXIF tarih/konum → Room veritabanı (ters indeks).
 3. **Arama anında — hiçbir ML modeli çalışmaz:** Türkçe sorgu kural tabanlı işlenir (küçük harf, ek ayıklama, eş anlamlılar, tarih/konum ifadeleri) → indekste arama + saklı skorlarla sıralama.
 
 ## Repo yapısı ↔ Rapor bölümleri
@@ -32,11 +32,13 @@ Model: **MobileCLIP2-S0** (`dfndr2b`) — görsel kodlayıcı 256×256 girdi, 51
 | Betik | Ne yapar |
 |---|---|
 | `ml/scripts/gorsel_model_disa_aktar.py` | Görsel kodlayıcıyı `ml/models/clip_gorsel.onnx` olarak dışa aktarır ve PyTorch ile karşılaştırarak doğrular |
-| `ml/scripts/kavram_vektorleri.py` | `ml/sozluk/kavramlar_v1.csv` (381 kavram, rakip grupları) → kavram başına CLIP metin vektörü (istem topluluğu) |
+| `ml/scripts/kavram_vektorleri.py` | `ml/sozluk/kavramlar_v1.csv` (403 kavram, rakip grupları) → kavram başına CLIP metin vektörü (istem topluluğu) |
 | `ml/scripts/goruntu_vektorleri.py` | Bir klasördeki fotoğrafların görsel vektörleri (Flickr8k: kalibrasyon ve deneyler) |
 | `ml/scripts/sozluk_db_olustur.py` | Kavramlar + kalibrasyon/eşikler + eş anlamlılar + üst kavramlar → `sozluk.db` (Room şemasından), assets'e kopyalar |
 | `ml/scripts/etiket_kaynaklari.py` | Kavramları etiketli veri kümelerine eşler: COCO nesneleri ve Places365 sahneleri (güçlü), açıklamalar (zayıf) |
 | `ml/scripts/esik_secimi.py` | Karma kalibrasyon + kavrama özel eşik seçimi (dev), v0 ile karşılaştırma (test) → `ml/sonuclar/esikler_v1.csv` |
+| `ml/scripts/klasik_yontem_maliyeti.py` | Arama anında metin kodlayıcı çalıştıran klasik yöntemin boyut ve süre maliyeti |
+| `ml/scripts/cihaz_olcumu.sh` | Bağlı cihazda indeksleme ve arama sürelerini ölçer (salt okunur) → `ml/sonuclar/cihaz_olcumu.txt` |
 | `ml/scripts/kontrol_listesi.py` | Kullanıcı testlerinde bildirilen hataların emülatör fotoğraflarında otomatik kontrolü |
 | `ml/scripts/esik_analizi.py` | Etiketleme yöntemlerini (ham eşik / kalibrasyon / kategori içi / softmax) Flickr8k'de karşılaştırır, eşikleri seçer |
 | `ml/scripts/bilesik_sorgu_analizi.py` | Çok kavramlı sorgularda kategori içi kuralın etkisi (şimdiki / kuralsız / sorgu-duyarlı) |

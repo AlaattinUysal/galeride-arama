@@ -131,7 +131,7 @@ internal fun PhotoDetailContent(uri: Uri?, takenAt: Long?, tags: List<TagRow>?, 
                             color = if (tag.rejected) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.onSurface,
                             textDecoration = if (tag.rejected) TextDecoration.LineThrough else null)
                         Text(if (tag.rejected) "çıkarıldı · bu kavramın aramasında görünmeyecek"
-                            else if (tag.category == PersonalConceptRepository.CATEGORY) "kişisel kavram" else tag.category,
+                            else if (tag.category == PersonalConceptRepository.CATEGORY) "kişisel kavram" else categoryLabel(tag.category),
                             style = MaterialTheme.typography.bodySmall,
                             color = if (tag.rejected) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant)
                     }
@@ -177,7 +177,7 @@ private fun TechnicalDetails(tags: List<TagRow>) {
             val personal = tag.category == PersonalConceptRepository.CATEGORY
             Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(tag.root, Modifier.weight(1.2f), style = MaterialTheme.typography.bodySmall, fontWeight = FontWeight.Medium)
-                Text(if (personal) "kişisel" else tag.category,
+                Text(if (personal) "kişisel" else categoryLabel(tag.category),
                     Modifier.weight(1f), style = MaterialTheme.typography.bodySmall)
                 Text(if (personal || !tag.z.isFinite()) "—" else "%.1f".format(tag.z),
                     Modifier.weight(1f), style = numericStyle, textAlign = TextAlign.End)
@@ -194,3 +194,10 @@ private fun TechnicalDetails(tags: List<TagRow>) {
         }
     }
 }
+
+/** Sözlükteki ASCII kategori anahtarlarının ekranda gösterilen Türkçe adları. */
+private val CATEGORY_LABELS = mapOf(
+    "doga" to "doğa", "esya" to "eşya", "mekan" to "mekân", "ulasim" to "ulaşım",
+)
+
+private fun categoryLabel(key: String) = CATEGORY_LABELS[key] ?: key

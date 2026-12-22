@@ -1,0 +1,6 @@
+Klasik yöntemin (arama anında metin kodlayıcı) maliyeti: rapor 1.1.3 / 2.1.
+
+Metin kodlayıcı: 63.4M parametre, ONNX fp32 253.8 MB (görsel kodlayıcı 45.6 MB)
+PyTorch-ONNX kosinüs: 1.000000
+Bilgisayar, 4 iş parçacığı, 200 sorgu: ortanca 40.2 ms, %95 49.5 ms; model yükleme 596 ms
+Çeviri (Türkçe -> İngilizce) modeli dahil değildir.

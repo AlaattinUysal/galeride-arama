@@ -148,3 +148,13 @@ H2) scripts/kisisel_kavram_onay.py, sonuclar/kisisel_kavram_onay.txt — kullan�
   (5 evet), 2. tur 5 soru (1 evet), 3. tur 1 soru (0 evet), sorulacak fotoğraf kalmadı. Kaydedilen kavram: 9 örnek,
   8 "bu değil". "karabasla" 9 sonuç, hepsi siyah köpek, 36 ms (eski akışta 4 sonuç); "karabasla sahilde" 3 sonuç,
   üçü de sahilde siyah köpek, 43 ms. Sözlük sorguları değişmedi: "karda köpek" 9, "piknik" 6, "bisiklet" 11, "sahil" 25.
+
+I) KLASİK YÖNTEMİN MALİYETİ (2026-12-22) — scripts/klasik_yontem_maliyeti.py, sonuclar/klasik_yontem_maliyeti.txt
+Klasik (PicQuery tarzı) yöntemde her aramada CLIP metin kodlayıcı çalışır. MobileCLIP2-S0 metin kodlayıcı: 63.4M
+parametre, ONNX fp32 253.8 MB (bizim uygulamadaki görsel kodlayıcı 45.6 MB). Bilgisayarda (4 iş parçacığı) sorgu başına
+ortanca 40.2 ms, p95 49.5 ms, model yükleme 596 ms; çeviri modeli hariç (alt sınır). Bizde bu maliyet sıfır.
+Doğruluk karşılaştırmasında aynı eşik ölçütü kullanılmalı (bölüm A, F1 eşik): metin vektörü 0.725/0.626 ->
+öğrenilmiş vektör 0.807/0.700 (kesinlik/duyarlılık). 0.868, ayrıca F0.5 eşik ölçütüne geçişin etkisini de içerir.
+Telefondaki süreler: scripts/cihaz_olcumu.sh (sonuclar/cihaz_olcumu_1.txt ve _2.txt; Pixel 7 emülatörü, 4 çekirdek, ortalama 1. / 2. ölçüm):
+  indeksleme 290.9 / 146.9 ms/fotoğraf (görsel model 228.1 / 125.4), arama 21.6 / 15.7 ms (15 sorgu x 20),
+  klasik metin kodlayıcı 265.9 / 119.2 ms (çeviri hariç). 1. ölçüm emülatör yeni açılmışken alındı; süreler yüke duyarlı.

@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1062" viewBox="0 0 900 1062" font-family="Times New Roman"><defs><marker id="ok" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#4A6274" stroke-width="1.5"/></marker></defs><rect width="900" height="1062" fill="#FFFFFF"/><rect x="5" y="5" width="890" height="835" rx="6" fill="#F6F9FB" stroke="#8AA3B3" stroke-width="1.4"/>
+<text x="19" y="27" text-anchor="start" font-size="15" fill="#10212C" font-weight="bold">FotoBul (Android telefon: Kotlin, minSdk 26)</text>
+<rect x="17" y="38" width="866" height="112" rx="6" fill="#FFFFFF" stroke="#8AA3B3" stroke-width="1.4"/>
+<text x="31" y="60" text-anchor="start" font-size="15" fill="#10212C" font-weight="bold">Arayüz: Jetpack Compose, Navigation, ViewModel + StateFlow, Coil</text>
+<rect x="51" y="72" width="226" height="66" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="253" y="79" width="15" height="13"/><rect x="249" y="81" width="8" height="3.5"/><rect x="249" y="86.5" width="8" height="3.5"/></g>
+<text x="164.0" y="101.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">Arama ekranı</text>
+<text x="164.0" y="119.5" text-anchor="middle" font-size="13" fill="#3C5363">sonuçlar, öneriler</text>
+<rect x="337" y="72" width="226" height="66" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="539" y="79" width="15" height="13"/><rect x="535" y="81" width="8" height="3.5"/><rect x="535" y="86.5" width="8" height="3.5"/></g>
+<text x="450.0" y="101.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">Fotoğraf ayrıntısı</text>
+<text x="450.0" y="119.5" text-anchor="middle" font-size="13" fill="#3C5363">"değil" geri bildirimi</text>
+<rect x="623" y="72" width="226" height="66" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="825" y="79" width="15" height="13"/><rect x="821" y="81" width="8" height="3.5"/><rect x="821" y="86.5" width="8" height="3.5"/></g>
+<text x="736.0" y="101.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">Kavram ekranları</text>
+<text x="736.0" y="119.5" text-anchor="middle" font-size="13" fill="#3C5363">örnek seçimi, onay turları</text>
+<rect x="17" y="200" width="272" height="452" rx="6" fill="#FFFFFF" stroke="#8AA3B3" stroke-width="1.4"/>
+<text x="31" y="222" text-anchor="start" font-size="15" fill="#10212C" font-weight="bold">İndeksleme (bir kez)</text>
+<rect x="51" y="235" width="226" height="64" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="253" y="242" width="15" height="13"/><rect x="249" y="244" width="8" height="3.5"/><rect x="249" y="249.5" width="8" height="3.5"/></g>
+<text x="164.0" y="263.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">IndexWorker</text>
+<text x="164.0" y="281.5" text-anchor="middle" font-size="13" fill="#3C5363">WorkManager</text>
+<rect x="51" y="319" width="226" height="64" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="253" y="326" width="15" height="13"/><rect x="249" y="328" width="8" height="3.5"/><rect x="249" y="333.5" width="8" height="3.5"/></g>
+<text x="164.0" y="347.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">GalleryRepository</text>
+<text x="164.0" y="365.5" text-anchor="middle" font-size="13" fill="#3C5363">MediaStore, EXIF</text>
+<polyline points="51,267.0 32,267.0 32,351.0 51,351.0" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<rect x="51" y="403" width="226" height="64" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="253" y="410" width="15" height="13"/><rect x="249" y="412" width="8" height="3.5"/><rect x="249" y="417.5" width="8" height="3.5"/></g>
+<text x="164.0" y="431.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">ImagePreprocessor</text>
+<text x="164.0" y="449.5" text-anchor="middle" font-size="13" fill="#3C5363">256×256 piksel</text>
+<polyline points="51,267.0 32,267.0 32,435.0 51,435.0" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<rect x="51" y="487" width="226" height="64" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="253" y="494" width="15" height="13"/><rect x="249" y="496" width="8" height="3.5"/><rect x="249" y="501.5" width="8" height="3.5"/></g>
+<text x="164.0" y="515.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">ClipImageEncoder</text>
+<text x="164.0" y="533.5" text-anchor="middle" font-size="13" fill="#3C5363">ONNX Runtime</text>
+<polyline points="51,267.0 32,267.0 32,519.0 51,519.0" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<rect x="51" y="571" width="226" height="64" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="253" y="578" width="15" height="13"/><rect x="249" y="580" width="8" height="3.5"/><rect x="249" y="585.5" width="8" height="3.5"/></g>
+<text x="164.0" y="599.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">ConceptTagger</text>
+<text x="164.0" y="617.5" text-anchor="middle" font-size="13" fill="#3C5363">iç çarpım, z skoru</text>
+<polyline points="51,267.0 32,267.0 32,603.0 51,603.0" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<rect x="314" y="200" width="272" height="452" rx="6" fill="#FFFFFF" stroke="#8AA3B3" stroke-width="1.4"/>
+<text x="328" y="222" text-anchor="start" font-size="15" fill="#10212C" font-weight="bold">Arama (modelsiz)</text>
+<rect x="348" y="235" width="226" height="64" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="550" y="242" width="15" height="13"/><rect x="546" y="244" width="8" height="3.5"/><rect x="546" y="249.5" width="8" height="3.5"/></g>
+<text x="461.0" y="263.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">SearchRepository</text>
+<text x="461.0" y="281.5" text-anchor="middle" font-size="13" fill="#3C5363">SQL + iç çarpım, model yok</text>
+<rect x="348" y="319" width="226" height="64" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="550" y="326" width="15" height="13"/><rect x="546" y="328" width="8" height="3.5"/><rect x="546" y="333.5" width="8" height="3.5"/></g>
+<text x="461.0" y="347.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">QueryParser</text>
+<text x="461.0" y="365.5" text-anchor="middle" font-size="13" fill="#3C5363">Türkçe sorgu çözümleme</text>
+<polyline points="348,267.0 329,267.0 329,351.0 348,351.0" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<rect x="348" y="403" width="226" height="64" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="550" y="410" width="15" height="13"/><rect x="546" y="412" width="8" height="3.5"/><rect x="546" y="417.5" width="8" height="3.5"/></g>
+<text x="461.0" y="431.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">SuffixMatcher</text>
+<text x="461.0" y="449.5" text-anchor="middle" font-size="13" fill="#3C5363">ek çözümleme</text>
+<polyline points="348,267.0 329,267.0 329,435.0 348,435.0" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<rect x="348" y="487" width="226" height="64" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="550" y="494" width="15" height="13"/><rect x="546" y="496" width="8" height="3.5"/><rect x="546" y="501.5" width="8" height="3.5"/></g>
+<text x="461.0" y="515.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">DateExpressionParser</text>
+<text x="461.0" y="533.5" text-anchor="middle" font-size="13" fill="#3C5363">"geçen yaz" vb.</text>
+<polyline points="348,267.0 329,267.0 329,519.0 348,519.0" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<rect x="348" y="571" width="226" height="64" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="550" y="578" width="15" height="13"/><rect x="546" y="580" width="8" height="3.5"/><rect x="546" y="585.5" width="8" height="3.5"/></g>
+<text x="461.0" y="599.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">CategoryRule</text>
+<text x="461.0" y="617.5" text-anchor="middle" font-size="13" fill="#3C5363">rakip kavram kuralı</text>
+<polyline points="348,267.0 329,267.0 329,603.0 348,603.0" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<rect x="611" y="200" width="272" height="210" rx="6" fill="#FFFFFF" stroke="#8AA3B3" stroke-width="1.4"/>
+<text x="625" y="222" text-anchor="start" font-size="15" fill="#10212C" font-weight="bold">Kişisel kavramlar</text>
+<rect x="645" y="235" width="226" height="64" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="847" y="242" width="15" height="13"/><rect x="843" y="244" width="8" height="3.5"/><rect x="843" y="249.5" width="8" height="3.5"/></g>
+<text x="748.0" y="263.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">PersonalConceptRepository</text>
+<text x="758.0" y="281.5" text-anchor="middle" font-size="13" fill="#3C5363">oluştur, önizle, sil, reddet</text>
+<rect x="645" y="319" width="226" height="64" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="847" y="326" width="15" height="13"/><rect x="843" y="328" width="8" height="3.5"/><rect x="843" y="333.5" width="8" height="3.5"/></g>
+<text x="758.0" y="347.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">PersonalConceptMath</text>
+<text x="758.0" y="365.5" text-anchor="middle" font-size="13" fill="#3C5363">örnek ortalaması, rakip</text>
+<polyline points="645,267.0 626,267.0 626,351.0 645,351.0" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<rect x="611" y="470" width="272" height="182" rx="6" fill="#FFFFFF" stroke="#8AA3B3" stroke-width="1.4"/>
+<text x="625" y="492" text-anchor="start" font-size="15" fill="#10212C" font-weight="bold">Sözlük erişimi</text>
+<rect x="645" y="520" width="226" height="100" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="847" y="527" width="15" height="13"/><rect x="843" y="529" width="8" height="3.5"/><rect x="843" y="534.5" width="8" height="3.5"/></g>
+<text x="758.0" y="549.5" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">DictionaryRepository</text>
+<text x="758.0" y="567.5" text-anchor="middle" font-size="13" fill="#3C5363">indeksleme, arama ve</text>
+<text x="758.0" y="584.5" text-anchor="middle" font-size="13" fill="#3C5363">kişisel kavramlara</text>
+<text x="758.0" y="601.5" text-anchor="middle" font-size="13" fill="#3C5363">kavramları verir</text>
+<rect x="17" y="690" width="866" height="138" rx="6" fill="#FFFFFF" stroke="#8AA3B3" stroke-width="1.4"/>
+<text x="31" y="712" text-anchor="start" font-size="15" fill="#10212C" font-weight="bold">Veri</text>
+<path d="M35,726 v80 a118.0,10 0 0 0 236,0 v-80" fill="#EAF2F7" stroke="#1F3A4D" stroke-width="1.6"/><ellipse cx="153.0" cy="726" rx="118.0" ry="10" fill="#EAF2F7" stroke="#1F3A4D" stroke-width="1.6"/>
+<text x="153.0" y="758" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">clip_gorsel.onnx</text>
+<text x="153.0" y="776" text-anchor="middle" font-size="13" fill="#3C5363">MobileCLIP2-S0 görsel</text>
+<text x="153.0" y="793" text-anchor="middle" font-size="13" fill="#3C5363">kodlayıcı, 45,6 MB</text>
+<path d="M332,726 v80 a118.0,10 0 0 0 236,0 v-80" fill="#EAF2F7" stroke="#1F3A4D" stroke-width="1.6"/><ellipse cx="450.0" cy="726" rx="118.0" ry="10" fill="#EAF2F7" stroke="#1F3A4D" stroke-width="1.6"/>
+<text x="450.0" y="758" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">fotobul_indeks.db (Room)</text>
+<text x="450.0" y="776" text-anchor="middle" font-size="13" fill="#3C5363">fotoğraf, etiket, vektör,</text>
+<text x="450.0" y="793" text-anchor="middle" font-size="13" fill="#3C5363">kişisel kavram, ret</text>
+<path d="M629,726 v80 a118.0,10 0 0 0 236,0 v-80" fill="#EAF2F7" stroke="#1F3A4D" stroke-width="1.6"/><ellipse cx="747.0" cy="726" rx="118.0" ry="10" fill="#EAF2F7" stroke="#1F3A4D" stroke-width="1.6"/>
+<text x="747.0" y="758" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">sozluk.db (Room)</text>
+<text x="747.0" y="776" text-anchor="middle" font-size="13" fill="#3C5363">403 kavram: vektör, eşik,</text>
+<text x="747.0" y="793" text-anchor="middle" font-size="13" fill="#3C5363">rakip grubu; eş anlamlılar</text>
+<polyline points="190,138 190,235" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<text x="198" y="185" text-anchor="start" font-size="13" fill="#4A6274" font-style="italic">başlat</text>
+<polyline points="240,138 240,172 505,172 505,235" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<text x="340" y="167" text-anchor="middle" font-size="13" fill="#4A6274" font-style="italic">arama</text>
+<polyline points="530,138 530,172 780,172 780,235" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<text x="640" y="167" text-anchor="middle" font-size="13" fill="#4A6274" font-style="italic">"değil"</text>
+<polyline points="825,138 825,235" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<text x="833" y="185" text-anchor="start" font-size="13" fill="#4A6274" font-style="italic">yönet</text>
+<polyline points="277,519 283,519 283,672 200,672 200,718" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<text x="192" y="684" text-anchor="end" font-size="13" fill="#4A6274" font-style="italic">model</text>
+<polyline points="277,267 301,267 301,704 360,704 360,718" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<text x="330" y="684" text-anchor="middle" font-size="13" fill="#4A6274" font-style="italic">yaz</text>
+<polyline points="574,260 592,260 592,672 430,672 430,717" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<text x="440" y="684" text-anchor="start" font-size="13" fill="#4A6274" font-style="italic">oku</text>
+<polyline points="840,299 840,312 877,312 877,440 602,440 602,700 530,700 530,718" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<text x="622" y="684" text-anchor="middle" font-size="13" fill="#4A6274" font-style="italic">yaz</text>
+<polyline points="574,278 598,278 598,455 758,455 758,520" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<polyline points="758,620 758,717" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<text x="766" y="684" text-anchor="start" font-size="13" fill="#4A6274" font-style="italic">oku</text>
+<rect x="5" y="890" width="890" height="165" rx="6" fill="#F6F9FB" stroke="#8AA3B3" stroke-width="1.4"/>
+<text x="19" y="912" text-anchor="start" font-size="15" fill="#10212C" font-weight="bold"></text>
+<text x="450" y="914" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">Hazırlık ve test ortamı (bilgisayar: Python, PyTorch, ONNX)</text>
+<rect x="17" y="930" width="163" height="110" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="156" y="937" width="15" height="13"/><rect x="152" y="939" width="8" height="3.5"/><rect x="152" y="944.5" width="8" height="3.5"/></g>
+<text x="98.5" y="973.0" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">Model aktarma</text>
+<text x="98.5" y="991.0" text-anchor="middle" font-size="13" fill="#3C5363">görsel kodlayıcı</text>
+<text x="98.5" y="1008.0" text-anchor="middle" font-size="13" fill="#3C5363">PyTorch → ONNX</text>
+<rect x="192" y="930" width="163" height="110" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="331" y="937" width="15" height="13"/><rect x="327" y="939" width="8" height="3.5"/><rect x="327" y="944.5" width="8" height="3.5"/></g>
+<text x="273.5" y="973.0" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">Veri setleri</text>
+<text x="273.5" y="991.0" text-anchor="middle" font-size="13" fill="#3C5363">Flickr8k, COCO,</text>
+<text x="273.5" y="1008.0" text-anchor="middle" font-size="13" fill="#3C5363">Places365</text>
+<rect x="367" y="930" width="163" height="110" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="506" y="937" width="15" height="13"/><rect x="502" y="939" width="8" height="3.5"/><rect x="502" y="944.5" width="8" height="3.5"/></g>
+<text x="448.5" y="973.0" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">Kavram öğrenme</text>
+<text x="448.5" y="991.0" text-anchor="middle" font-size="13" fill="#3C5363">metin + etiketli</text>
+<text x="448.5" y="1008.0" text-anchor="middle" font-size="13" fill="#3C5363">fotoğraf</text>
+<rect x="542" y="930" width="163" height="110" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="681" y="937" width="15" height="13"/><rect x="677" y="939" width="8" height="3.5"/><rect x="677" y="944.5" width="8" height="3.5"/></g>
+<text x="623.5" y="973.0" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">Eşik seçimi</text>
+<text x="623.5" y="991.0" text-anchor="middle" font-size="13" fill="#3C5363">dev'de seçim,</text>
+<text x="623.5" y="1008.0" text-anchor="middle" font-size="13" fill="#3C5363">test'te ölçüm</text>
+<rect x="717" y="930" width="163" height="110" fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.6"/>
+<g fill="#FFFFFF" stroke="#1F3A4D" stroke-width="1.1"><rect x="856" y="937" width="15" height="13"/><rect x="852" y="939" width="8" height="3.5"/><rect x="852" y="944.5" width="8" height="3.5"/></g>
+<text x="798.5" y="973.0" text-anchor="middle" font-size="15" fill="#10212C" font-weight="bold">Sözlük üretimi</text>
+<text x="798.5" y="991.0" text-anchor="middle" font-size="13" fill="#3C5363">CSV + vektör</text>
+<text x="798.5" y="1008.0" text-anchor="middle" font-size="13" fill="#3C5363">+ eşik</text>
+<polyline points="355,985 367,985" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<polyline points="530,985 542,985" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<polyline points="705,985 717,985" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<polyline points="98,930 98,815" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<text x="108" y="865" text-anchor="start" font-size="13" fill="#4A6274" font-style="italic">pakete eklenir</text>
+<polyline points="798,930 798,815" fill="none" stroke="#4A6274" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<text x="788" y="865" text-anchor="end" font-size="13" fill="#4A6274" font-style="italic">pakete eklenir</text></svg>

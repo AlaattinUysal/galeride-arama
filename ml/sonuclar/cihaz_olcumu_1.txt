@@ -1,0 +1,33 @@
+Cihaz üstü süre ölçümü: 2026-12-22
+klasik/model yükleme 18138 ms
+klasik/metin kodlayıcı (çeviri hariç) | n=100 ortalama=265.88 ortanca=245.50 p95=467.18 enaz=115.30 encok=508.43 ms
+arama/köpek (70 sonuç) | n=20 ortalama=27.28 ortanca=26.05 p95=37.81 enaz=19.12 encok=40.77 ms
+arama/karda köpek (9 sonuç) | n=20 ortalama=30.51 ortanca=31.35 p95=42.01 enaz=18.68 encok=47.14 ms
+arama/sahilde gün batımı (0 sonuç) | n=20 ortalama=15.48 ortanca=14.65 p95=21.18 enaz=9.09 encok=23.27 ms
+arama/bisikletli çocuk (1 sonuç) | n=20 ortalama=24.62 ortanca=24.32 p95=32.34 enaz=14.65 encok=33.81 ms
+arama/piknik (6 sonuç) | n=20 ortalama=11.35 ortanca=10.46 p95=16.36 enaz=5.64 encok=22.02 ms
+arama/siyah köpek (32 sonuç) | n=20 ortalama=30.28 ortanca=28.96 p95=38.68 enaz=19.88 encok=42.81 ms
+arama/kayak (2 sonuç) | n=20 ortalama=16.03 ortanca=13.67 p95=26.38 enaz=7.83 encok=42.87 ms
+arama/dağ (16 sonuç) | n=20 ortalama=23.55 ortanca=17.02 p95=42.39 enaz=8.81 encok=48.01 ms
+arama/parkta çocuk (7 sonuç) | n=20 ortalama=22.06 ortanca=22.09 p95=34.46 enaz=11.66 encok=35.19 ms
+arama/havuzda çocuk (6 sonuç) | n=20 ortalama=21.69 ortanca=19.64 p95=29.91 enaz=12.54 encok=42.47 ms
+arama/kırmızı araba (0 sonuç) | n=20 ortalama=16.33 ortanca=12.69 p95=27.06 enaz=9.81 encok=30.41 ms
+arama/yaşlı kadın (4 sonuç) | n=20 ortalama=18.73 ortanca=16.18 p95=26.89 enaz=9.01 encok=28.41 ms
+arama/geçen yaz sahil (0 sonuç) | n=20 ortalama=13.55 ortanca=12.05 p95=19.83 enaz=9.20 encok=19.95 ms
+arama/karda kedi ve bisiklet (0 sonuç) | n=20 ortalama=21.06 ortanca=18.85 p95=32.40 enaz=13.63 encok=35.41 ms
+arama/çimde koşan köpek (15 sonuç) | n=20 ortalama=31.76 ortanca=32.13 p95=40.81 enaz=17.28 encok=42.11 ms
+arama/TÜMÜ | n=300 ortalama=21.62 ortanca=20.90 p95=37.83 enaz=5.64 encok=48.01 ms
+Cihaz: sdk_gphone16k_x86_64, API 37, x86_64, 4 çekirdek
+indeksleme/ön işleme | n=100 ortalama=60.68 ortanca=50.63 p95=101.00 enaz=28.39 encok=386.95 ms
+indeksleme/görsel model | n=100 ortalama=228.08 ortanca=207.80 p95=396.66 enaz=124.94 encok=430.38 ms
+indeksleme/etiketleme | n=100 ortalama=2.10 ortanca=1.20 p95=6.42 enaz=0.71 encok=11.78 ms
+indeksleme/toplam | n=100 ortalama=290.85 ortanca=266.71 p95=477.81 enaz=159.07 encok=748.25 ms
+Dosya boyutları (bayt):
+total 4492
+-rw-rw---- 1 u0_a230 u0_a230       2310144 2026-12-21 22:13 fotobul_indeks.db
+-rw-rw---- 1 u0_a230 u0_a230         32768 2026-12-22 13:24 fotobul_indeks.db-shm
+-rw-rw---- 1 u0_a230 u0_a230        428512 2026-12-21 22:26 fotobul_indeks.db-wal
+-rw-rw---- 1 u0_a230 u0_a230_cache 1748992 2026-12-20 13:33 sozluk.db
+-rw------- 1 u0_a230 u0_a230         32768 2026-12-22 13:24 sozluk.db-shm
+-rw------- 1 u0_a230 u0_a230         12392 2026-12-20 13:33 sozluk.db-wal
+APK (debug, 2 mimari): 111298399
